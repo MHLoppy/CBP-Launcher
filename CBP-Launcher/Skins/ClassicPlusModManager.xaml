@@ -1,6 +1,6 @@
 ﻿<UserControl x:Class="CBPLauncher.Skins.ClassicPlusModManager"
              xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
-             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:loc="clr-namespace:CBPLauncher" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
              xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
              xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
              xmlns:local="clr-namespace:CBPLauncher.Skins"
@@ -32,13 +32,13 @@
                 <ColumnDefinition Width="*"/>
             </Grid.ColumnDefinitions>
 
-            <TextBlock Name="ErrorTextBlock" Text="The current plugins system has been deprecated." Grid.ColumnSpan="6" Margin="0,100,0,0" HorizontalAlignment="Center" Foreground="WhiteSmoke" FontSize="18" Panel.ZIndex="2"/>
+            <TextBlock Name="ErrorTextBlock" Text="{loc:UiText DeprecatedPlugins}" Grid.ColumnSpan="6" Margin="0,100,0,0" HorizontalAlignment="Center" Foreground="WhiteSmoke" FontSize="18" Panel.ZIndex="2"/>
 
             <!-- Headers (title, version, author etc -->
-            <TextBlock Grid.Column="0" Margin="0,2,0,0" FontWeight="SemiBold" Foreground="WhiteSmoke" Text="On" HorizontalAlignment="Center"/>
-            <TextBlock Grid.Column="1" Margin="0,2,0,0" FontWeight="SemiBold" Foreground="WhiteSmoke" Text="+CBP" HorizontalAlignment="Center" ToolTip="Whether the plugin/mod is compatible with CBP. If it isn't, CBP will need to be unloaded to use the plugin/mod."/>
-            <TextBlock Grid.Column="2" Margin="0,2,0,0" FontWeight="SemiBold" Foreground="WhiteSmoke" Text="Plugin Name" HorizontalAlignment="Center"/>
-            <TextBlock Grid.Column="3" Margin="0,2,0,0" FontWeight="SemiBold" Foreground="WhiteSmoke" Text="Author(s)" HorizontalAlignment="Center"/>
+            <TextBlock Grid.Column="0" Margin="0,2,0,0" FontWeight="SemiBold" Foreground="WhiteSmoke" Text="{loc:UiText On}" HorizontalAlignment="Center"/>
+            <TextBlock Grid.Column="1" Margin="0,2,0,0" FontWeight="SemiBold" Foreground="WhiteSmoke" Text="+CBP" HorizontalAlignment="Center" ToolTip="{loc:UiText PluginTooltip}"/>
+            <TextBlock Grid.Column="2" Margin="0,2,0,0" FontWeight="SemiBold" Foreground="WhiteSmoke" Text="{loc:UiText PluginName}" HorizontalAlignment="Center"/>
+            <TextBlock Grid.Column="3" Margin="0,2,0,0" FontWeight="SemiBold" Foreground="WhiteSmoke" Text="{loc:UiText Authors}" HorizontalAlignment="Center"/>
             <TextBlock Grid.Column="4" Margin="0,2,0,0" FontWeight="SemiBold" Foreground="WhiteSmoke" Text="Version" HorizontalAlignment="Center"/>
             <TextBlock Grid.Column="5" Margin="0,2,0,0" FontWeight="SemiBold" Foreground="WhiteSmoke" Text="Info" HorizontalAlignment="Center"/>
 

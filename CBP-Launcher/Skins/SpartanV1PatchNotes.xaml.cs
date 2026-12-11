@@ -58,7 +58,7 @@ namespace CBPLauncher.Skins
                 // replicate top so it looks similar
                 Paragraph paragraph = new Paragraph();
                 placeholder.Blocks.Add(paragraph);
-                Run text1 = new Run("For explanations and more details about these changes, check the full patch notes.");
+                Run text1 = new Run(UiText.Get("PatchNotesDetails"));
                 paragraph.Inlines.Add(text1);
                 string placeholderHtml = "<html><body style='background-color: #DFF3F3F3; font-family: sans-serif; color: #FF1A1A1A;'>";
 
@@ -148,9 +148,9 @@ namespace CBPLauncher.Skins
             // https://stackoverflow.com/questions/2288999/how-can-i-get-a-flowdocument-hyperlink-to-launch-browser-and-go-to-url-in-a-wpf
             Paragraph paragraph = new Paragraph();
             doc.Blocks.Add(paragraph);
-            Run normaltext1 = new Run("For explanations and more details about these changes, check the ");
+            Run normaltext1 = new Run(UiText.Get("PatchNotesDetailsPrefix"));
             paragraph.Inlines.Add(normaltext1);
-            Run linktext = new Run("full patch notes");
+            Run linktext = new Run(UiText.Get("PatchNotesFull"));
             Hyperlink workshoplink = new Hyperlink(linktext);
             workshoplink.NavigateUri = new Uri("https://mhloppy.com/category/rise-of-nations/cbp-patch-notes/");
             workshoplink.RequestNavigate += new RequestNavigateEventHandler(PatchNotes_RequestNavigate);
@@ -166,7 +166,7 @@ namespace CBPLauncher.Skins
             else
             {
                 Paragraph errorParagraph = new Paragraph();
-                errorParagraph.Inlines.Add(new Run("Unable to load patch notes file (maybe CBP isn't loaded)."));
+                errorParagraph.Inlines.Add(new Run(UiText.Get("PatchNotesUnavailable")));
                 doc.Blocks.Add(errorParagraph);
             }
 

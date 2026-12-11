@@ -1,6 +1,6 @@
 ﻿<UserControl x:Class="CBPLauncher.Skins.ClassicPlus"
              xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
-             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:loc="clr-namespace:CBPLauncher" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
              xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
              xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
              xmlns:local="clr-namespace:CBPLauncher.Skins"
@@ -68,7 +68,7 @@
                     <ContentControl Content="{Binding Announcements}" Margin="6,4,6,31"/>
                 </Grid>
 
-                <Button Name="CPOther" Content=" Other.." Command="{Binding CPTabOtherCommand}" Style="{StaticResource ImageButtonHoverFixCentral87}" HorizontalAlignment="Left" Margin="165,202,-1000,0" VerticalAlignment="Top" Width="87" Height="32" FontSize="20" FontWeight="SemiBold" Foreground="{Binding OtherButtonFontColor}" BorderBrush="{x:Null}" BorderThickness="0" Grid.ColumnSpan="3" Panel.ZIndex="5" ClipToBounds="False">
+                <Button Name="CPOther" Content="{loc:UiText OtherTab}" Command="{Binding CPTabOtherCommand}" Style="{StaticResource ImageButtonHoverFixCentral87}" HorizontalAlignment="Left" Margin="165,202,-1000,0" VerticalAlignment="Top" Width="87" Height="32" FontSize="20" FontWeight="SemiBold" Foreground="{Binding OtherButtonFontColor}" BorderBrush="{x:Null}" BorderThickness="0" Grid.ColumnSpan="3" Panel.ZIndex="5" ClipToBounds="False">
                     <Button.Background>
                         <ImageBrush ImageSource="{Binding CPTabOtherButtonImage}"/>
                     </Button.Background>
@@ -98,12 +98,12 @@
                         <BooleanToVisibilityConverter x:Key="BoolToVis" />
                     </Button.Resources>
                     <Button.Content>
-                        <TextBlock HorizontalAlignment="Center" Text="PRESS FOR &#x0d;&#x0a;ONCE-OFF &#x0d;&#x0a;FIX FOR &#x0d;&#x0a;JUNE PATCH" FontSize="15" FontWeight="SemiBold"/>
+                        <TextBlock HorizontalAlignment="Center" Text="{loc:UiText JunePatchCompact}" FontSize="15" FontWeight="SemiBold"/>
                     </Button.Content>
                 </Button>-->
 
                 <!-- way above the logo box -->
-                <!--<Label Content="Checking for updates..." Foreground="#f8f8f8" Margin="0,-30,-15,0" HorizontalAlignment="Center" FontSize="22" FontWeight="SemiBold" Visibility="Hidden">
+                <!--<Label Content="{loc:UiText CheckingUpdates}" Foreground="#f8f8f8" Margin="0,-30,-15,0" HorizontalAlignment="Center" FontSize="22" FontWeight="SemiBold" Visibility="Hidden">
                     <Label.Effect>
                         <DropShadowEffect ShadowDepth="0" BlurRadius="5"/>
                     </Label.Effect>
@@ -120,7 +120,7 @@
 
                 <!-- above the logo box (but not counting the FAR above logo box stuff) -->
                 <!-- This button is intended to be enabled when user enables *not* auto-updating CBP -->
-                <!--<Button Content="Update?" HorizontalAlignment="Left" Margin="93,4,0,0" VerticalAlignment="Top" Width="70" Height="17" Padding="0,0,0,0" Visibility="Hidden"/>-->
+                <!--<Button Content="{loc:UiText UpdateQuestion}" HorizontalAlignment="Left" Margin="93,4,0,0" VerticalAlignment="Top" Width="70" Height="17" Padding="0,0,0,0" Visibility="Hidden"/>-->
 
                 <!-- logo in box -->
                 <Grid Panel.ZIndex="100" Width="189" Height="187" Margin="15,0,0,22" Visibility="{Binding SpinnerActive, Converter={StaticResource BoolToVis}}">
@@ -162,9 +162,9 @@
                 <StackPanel Grid.Row="1" Margin="0,0,0,0">
                     <!-- The button images seem to be slightly dim on the left side - not sure why -->
                     <Button Content="{Binding LaunchButtonText}" Command="{Binding PlayButtonCommand}" Style="{StaticResource LauncherPrimaryButton}" Grid.Row="1" Foreground="LightGray" FontSize="20" FontWeight="SemiBold" HorizontalAlignment="Left" Margin="32.5,9,0,0" VerticalAlignment="Top" Width="191" Height="34" BorderThickness="0"/>
-                    <Button Content="Workshop Page" Command="{Binding WorkshopCommand}" Style="{StaticResource LauncherPrimaryButton}" Grid.Row="1" Foreground="LightGray" FontSize="20" FontWeight="SemiBold" HorizontalAlignment="Left" Margin="32.5,17,0,0" VerticalAlignment="Top" Width="191" Height="34" BorderThickness="0" ToolTip="Open CBP's Steam Workshop page in external browser."/>
-                    <Button Content="GitHub" Command="{Binding GithubCommand}" Style="{StaticResource LauncherPrimaryButton}" Grid.Row="1" Foreground="LightGray" FontSize="20" FontWeight="SemiBold" HorizontalAlignment="Left" Margin="32.5,17,0,0" VerticalAlignment="Top" Width="191" Height="34" BorderThickness="0" ToolTip="Open CBP Launcher's GitHub page in external browser."/>
-                    <Button Content="RoN Discord" Command="{Binding DiscordCommand}" Style="{StaticResource LauncherPrimaryButton}" Grid.Row="1" Foreground="LightGray" FontSize="20" FontWeight="SemiBold" HorizontalAlignment="Left" Margin="32.5,17,0,0" VerticalAlignment="Top" Width="191" Height="34" BorderThickness="0" ToolTip="Open invite link for Rise of Nations community Discord server in external browser / Discord."/>
+                    <Button Content="{loc:UiText WorkshopPage}" Command="{Binding WorkshopCommand}" Style="{StaticResource LauncherPrimaryButton}" Grid.Row="1" Foreground="LightGray" FontSize="20" FontWeight="SemiBold" HorizontalAlignment="Left" Margin="32.5,17,0,0" VerticalAlignment="Top" Width="191" Height="34" BorderThickness="0" ToolTip="{loc:UiText WorkshopTooltip}"/>
+                    <Button Content="GitHub" Command="{Binding GithubCommand}" Style="{StaticResource LauncherPrimaryButton}" Grid.Row="1" Foreground="LightGray" FontSize="20" FontWeight="SemiBold" HorizontalAlignment="Left" Margin="32.5,17,0,0" VerticalAlignment="Top" Width="191" Height="34" BorderThickness="0" ToolTip="{loc:UiText GitHubTooltip}"/>
+                    <Button Content="{loc:UiText RonDiscord}" Command="{Binding DiscordCommand}" Style="{StaticResource LauncherPrimaryButton}" Grid.Row="1" Foreground="LightGray" FontSize="20" FontWeight="SemiBold" HorizontalAlignment="Left" Margin="32.5,17,0,0" VerticalAlignment="Top" Width="191" Height="34" BorderThickness="0" ToolTip="{loc:UiText DiscordTooltip}"/>
                 </StackPanel>
 
                 <!-- mini (the margin preview is 2px left of reality - not sure why -->
@@ -203,10 +203,10 @@
 
                 <StackPanel Margin="138,5,0,0">
                     <!-- patch notes is default check (looks weird when switching skins but not a big deal) -->
-                    <RadioButton Name="CPPN" Content="Patch Notes" Command="{Binding CPTabPatchNotesCommand}" Style="{StaticResource BBRadioButton2}" Height="32" Foreground="LightGray" FontSize="16" FontWeight="SemiBold" Margin="10,6,-10,0" IsChecked="{Binding CPPNChecked}"/>
-                    <RadioButton Name="CPMM" Content="Plugins" Command="{Binding CPTabModManagerCommand}" Style="{StaticResource BBRadioButton2}" Height="32" Foreground="LightGray" FontSize="16" FontWeight="SemiBold" Margin="10,9,-10,0" IsChecked="{Binding CPMMChecked}" Visibility="Hidden"/>
+                    <RadioButton Name="CPPN" Content="{loc:UiText PatchNotes}" Command="{Binding CPTabPatchNotesCommand}" Style="{StaticResource BBRadioButton2}" Height="32" Foreground="LightGray" FontSize="16" FontWeight="SemiBold" Margin="10,6,-10,0" IsChecked="{Binding CPPNChecked}"/>
+                    <RadioButton Name="CPMM" Content="{loc:UiText Plugins}" Command="{Binding CPTabModManagerCommand}" Style="{StaticResource BBRadioButton2}" Height="32" Foreground="LightGray" FontSize="16" FontWeight="SemiBold" Margin="10,9,-10,0" IsChecked="{Binding CPMMChecked}" Visibility="Hidden"/>
                     <RadioButton Name="CPO" Content="Options" Command="{Binding CPTabOptionsCommand}" Style="{StaticResource BBRadioButton2}" Height="32" Foreground="LightGray" FontSize="16" FontWeight="SemiBold" Margin="10,9,-10,0" IsChecked="{Binding CPOChecked}"/>
-                    <RadioButton Name="CPL" Content="Log" Command="{Binding CPTabLogCommand}" Style="{StaticResource BBRadioButton2}" Height="32" Foreground="LightGray" FontSize="16" FontWeight="SemiBold" Margin="10,9,-10,0" IsChecked="{Binding CPLChecked}"/>
+                    <RadioButton Name="CPL" Content="{loc:UiText Log}" Command="{Binding CPTabLogCommand}" Style="{StaticResource BBRadioButton2}" Height="32" Foreground="LightGray" FontSize="16" FontWeight="SemiBold" Margin="10,9,-10,0" IsChecked="{Binding CPLChecked}"/>
                 </StackPanel>
 
                 <!-- ngl I feel amazing about realising I could do this to get the rounded corners without sacrificing the highlighting / selection color change -->

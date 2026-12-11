@@ -156,7 +156,7 @@ namespace CBPLauncher.Logic
             }
         }
 
-        private string launchStatusText = "Initializing...";
+        private string launchStatusText = UiText.Get("Initializing");
         public string LaunchStatusText
         {
             get => launchStatusText;
@@ -333,7 +333,7 @@ namespace CBPLauncher.Logic
             }
         }
 
-        private string logHeaderText = "Simple Log";
+        private string logHeaderText = UiText.Get("SimpleLog");
         public string LogHeaderText
         {
             get => logHeaderText;
@@ -610,7 +610,7 @@ namespace CBPLauncher.Logic
         }
 
 
-        private string optTitle = "Checking title...";
+        private string optTitle = UiText.Get("CheckTitle");
         public string OptTitle
         {
             get => optTitle;
@@ -830,69 +830,69 @@ namespace CBPLauncher.Logic
                 switch (_status)
                 {
                     case LauncherStatus.gettingReady:
-                        LaunchStatusText = "Initializing...";
+                        LaunchStatusText = UiText.Get("Initializing");
                         LaunchStatusColor = Brushes.White;
-                        LaunchButtonText = "Launch Game";
+                        LaunchButtonText = UiText.Get("LaunchGame");
                         LaunchEnabled = false;
                         break;
                     case LauncherStatus.readyCbpLoaded:
-                        LaunchStatusText = "Ready: CBP enabled";
+                        LaunchStatusText = UiText.Get("CbpEnabled");
                         LaunchStatusColor = Brushes.LimeGreen;
-                        LaunchButtonText = "Launch Game";
+                        LaunchButtonText = UiText.Get("LaunchGame");
                         LaunchEnabled = true;
                         LogoCBP = true;
                         LogoRoNEE = false;
                         LogoCBPPR = false;
                         break;
                     case LauncherStatus.readyEeLoaded:
-                        LaunchStatusText = "Ready: CBP disabled";
+                        LaunchStatusText = UiText.Get("CbpDisabled");
                         LaunchStatusColor = Brushes.Orange;
-                        LaunchButtonText = "Launch Game";
+                        LaunchButtonText = UiText.Get("LaunchGame");
                         LaunchEnabled = true;
                         LogoCBP = false;
                         LogoRoNEE = true;
                         LogoCBPPR = false;
                         break;
                     case LauncherStatus.readyCbpPrLoaded:
-                        LaunchStatusText = "Ready: CBP PR enabled";
+                        LaunchStatusText = UiText.Get("PrereleaseEnabled");
                         LaunchStatusColor = Brushes.CornflowerBlue;
-                        LaunchButtonText = "Launch Game";
+                        LaunchButtonText = UiText.Get("LaunchGame");
                         LaunchEnabled = true;
                         LogoCBP = false;
                         LogoRoNEE = false;
                         LogoCBPPR = true;
                         break;
                     case LauncherStatus.readyCbpOldLoaded:
-                        LaunchStatusText = "Ready: Old CBP enabled";
+                        LaunchStatusText = UiText.Get("OldCbpEnabled");
                         LaunchStatusColor = Brushes.CornflowerBlue;
-                        LaunchButtonText = "Launch Game";
+                        LaunchButtonText = UiText.Get("LaunchGame");
                         LaunchEnabled = true;
                         LogoCBP = true;
                         LogoRoNEE = false;
                         LogoCBPPR = false;
                         break;
                     case LauncherStatus.loadFailed:
-                        LaunchStatusText = "Error: unable to load CBP";
+                        LaunchStatusText = UiText.Get("LoadError");
                         LaunchStatusColor = Brushes.Red;
-                        LaunchButtonText = "Retry Unload?";
+                        LaunchButtonText = UiText.Get("RetryUnload");
                         LaunchEnabled = true;
                         LogoCBP = false;
                         LogoRoNEE = false;
                         LogoCBPPR = false;
                         break;
                     case LauncherStatus.unloadFailed:
-                        LaunchStatusText = "Error: unable to unload CBP";
+                        LaunchStatusText = UiText.Get("UnloadError");
                         LaunchStatusColor = Brushes.Red;
-                        LaunchButtonText = "Retry Unload?";
+                        LaunchButtonText = UiText.Get("RetryUnload");
                         LaunchEnabled = true;
                         LogoCBP = false;
                         LogoRoNEE = false;
                         LogoCBPPR = false;
                         break;
                     case LauncherStatus.installFailed:
-                        LaunchStatusText = "Error: update failed";
+                        LaunchStatusText = UiText.Get("UpdateError");
                         LaunchStatusColor = Brushes.Red;
-                        LaunchButtonText = "Retry Update?";
+                        LaunchButtonText = UiText.Get("RetryUpdate");
                         LaunchEnabled = true;
                         LogoCBP = false;
                         LogoRoNEE = false;
@@ -900,7 +900,7 @@ namespace CBPLauncher.Logic
                         break;
                     // I tried renaming the *Local to *Workshop and VS2019 literally did the opposite of that (by renaming what I just changed) instead of doing what it said it would wtf
                     case LauncherStatus.installingFirstTimeLocal:                       /// primary method: use workshop files;
-                        LaunchStatusText = "Installing CBP from local files...";      /// means no local-mods CBP detected
+                        LaunchStatusText = UiText.Get("InstallingLocal");      /// means no local-mods CBP detected
                         LaunchStatusColor = Brushes.Yellow;
                         LaunchEnabled = false;
                         LogoCBP = false;
@@ -908,7 +908,7 @@ namespace CBPLauncher.Logic
                         LogoCBPPR = false;
                         break;
                     case LauncherStatus.installingUpdateLocal:                          /// primary method: use workshop files;
-                        LaunchStatusText = "Installing update from local files...";   /// local-mods CBP detected, but out of date compared to workshop version.txt
+                        LaunchStatusText = UiText.Get("UpdatingLocal");   /// local-mods CBP detected, but out of date compared to workshop version.txt
                         LaunchStatusColor = Brushes.Yellow;
                         LaunchEnabled = false;
                         LogoCBP = false;
@@ -916,27 +916,27 @@ namespace CBPLauncher.Logic
                         LogoCBPPR = false;
                         break;
                     case LauncherStatus.connectionProblemLoaded:
-                        LaunchStatusText = "Connection issue (CBP loaded)";
+                        LaunchStatusText = UiText.Get("ConnectionCbp");
                         LaunchStatusColor = Brushes.OrangeRed;
-                        LaunchButtonText = "Launch game";
+                        LaunchButtonText = UiText.Get("LaunchGameAlternate");
                         LaunchEnabled = true;
                         LogoCBP = true;
                         LogoRoNEE = false;
                         LogoCBPPR = false;
                         break;
                     case LauncherStatus.connectionProblemUnloaded:
-                        LaunchStatusText = "Connection issue (CBP not loaded)";
+                        LaunchStatusText = UiText.Get("ConnectionEe");
                         LaunchStatusColor = Brushes.OrangeRed;
-                        LaunchButtonText = "Launch game";
+                        LaunchButtonText = UiText.Get("LaunchGameAlternate");
                         LaunchEnabled = true;
                         LogoCBP = false;
                         LogoRoNEE = true;
                         LogoCBPPR = false;
                         break;
                     case LauncherStatus.installProblem:
-                        LaunchStatusText = "Potential installation error";
+                        LaunchStatusText = UiText.Get("InstallationProblem");
                         LaunchStatusColor = Brushes.OrangeRed;
-                        LaunchButtonText = "Launch game";
+                        LaunchButtonText = UiText.Get("LaunchGameAlternate");
                         LaunchEnabled = true;
                         LogoCBP = false;
                         LogoRoNEE = false;
@@ -1167,8 +1167,8 @@ namespace CBPLauncher.Logic
             }
             catch (Exception ex)
             {
-                MessageBox.Show("Error assigning paths (path 2):" + ex);
-                CBPLogger.GetInstance.Error("Error assigning paths (path 2):" + ex);
+                MessageBox.Show(UiText.Get("ErrorAssigningPaths") + ex);
+                CBPLogger.GetInstance.Error(UiText.Get("ErrorAssigningPaths") + ex);
                 LogManager.Shutdown();
                 Environment.Exit(0);
             }
@@ -1389,11 +1389,11 @@ namespace CBPLauncher.Logic
 
                     if (Properties.Settings.Default.UseFancyLogging)
                     {
-                        MessageBox.Show("Fancy log viewer enabled. CBP Launcher may need to be restarted for the change to be fully reflected.");
+                        MessageBox.Show(UiText.Get("EnableDetailedLog"));
                     }
                     else
                     {
-                        MessageBox.Show("Fancy log viewer disabled. CBP Launcher may need to be restarted for the change to be fully reflected.");
+                        MessageBox.Show(UiText.Get("DisableDetailedLog"));
                     }
                 });
 
@@ -1414,13 +1414,13 @@ namespace CBPLauncher.Logic
 
                 ResetSettingsCommand = new RelayCommand(async o =>
                 {
-                    if (MessageBox.Show("Are you sure you want to reset all settings?", "Confirm settings reset", MessageBoxButton.YesNo) == MessageBoxResult.Yes)
+                    if (MessageBox.Show(UiText.Get("ConfirmResetPrompt"), UiText.Get("ConfirmResetTitle"), MessageBoxButton.YesNo) == MessageBoxResult.Yes)
                     {
                         await ResetSettings(true);
                     }
                     else
                     {
-                        MessageBox.Show("No action has been taken.");
+                        MessageBox.Show(UiText.Get("NoAction"));
                     }
                 });
 
@@ -1947,7 +1947,7 @@ namespace CBPLauncher.Logic
         {
             while (true)
             {
-                string userpathTitle = "Unable to detect RoN install";
+                string userpathTitle = UiText.Get("PathNotDetected");
                 string userpathMessage = "Please provide the file path to the folder where Rise of Nations: Extended Edition is installed."
                                          + "\n\ne.g. D:\\Steamgames\\common\\Rise of Nations";
                 string userPath = Interaction.InputBox(userpathMessage, userpathTitle);
@@ -1959,7 +1959,7 @@ namespace CBPLauncher.Logic
                     return userPath;
                 }
 
-                string retryTitle = "Invalid Path";
+                string retryTitle = UiText.Get("InvalidPath");
                 string retryMessage = "Rise of Nations install not detected in that location."
                                       + " The path needs to be to the folder containing riseofnations.exe."
                                       + "\n\nWould you like to try again?";
@@ -1989,7 +1989,7 @@ namespace CBPLauncher.Logic
 
         private void RonPathNotFoundShutdown()
         {
-            MessageBox.Show("RoN path could not be determined. Launcher will now close.");
+            MessageBox.Show(UiText.Get("GameDirectoryUnknown"));
             CBPLogger.GetInstance.Warning("RoN path could not be determined.");
             LogManager.Shutdown();
             Environment.Exit(0);
@@ -2173,7 +2173,7 @@ namespace CBPLauncher.Logic
             catch (Exception ex)
             {
                 CBPLogger.GetInstance.Error($"Error changing data files: {ex}");
-                MessageBox.Show("Error changing data files: " + ex);
+                MessageBox.Show(UiText.Get("ErrChangeData") + ex);
                 LogManager.Shutdown();
                 Environment.Exit(-1);
             }
@@ -2196,7 +2196,7 @@ namespace CBPLauncher.Logic
             catch (Exception ex)
             {
                 CBPLogger.GetInstance.Error($"Error actually loading files: {ex}");
-                MessageBox.Show("Error actually loading files: " + ex);
+                MessageBox.Show(UiText.Get("ErrLoadData") + ex);
                 LogManager.Shutdown();
                 Environment.Exit(-1);
             }
@@ -2250,8 +2250,8 @@ namespace CBPLauncher.Logic
             }
             catch (Exception ex)
             {
-                MessageBox.Show("Error loading conquest files: " + ex);
-                CBPLogger.GetInstance.Error("Error loading conquest files: " + ex);
+                MessageBox.Show(UiText.Get("ErrLoadCampaign") + ex);
+                CBPLogger.GetInstance.Error(UiText.Get("ErrLoadCampaign") + ex);
             }
         }
 
@@ -2306,7 +2306,7 @@ namespace CBPLauncher.Logic
             }
             catch (Exception ex)
             {
-                MessageBox.Show("Error unloading conquest files (this is not a critical error) " + ex);
+                MessageBox.Show(UiText.Get("ErrUnloadCampaign") + ex);
                 CBPLogger.GetInstance.Error("Error unloading conquest files " + ex);
             }
         }
@@ -2341,7 +2341,7 @@ namespace CBPLauncher.Logic
             catch (Exception ex)
             {
                 //not a critical error - bad conquest files will still allow multiplayer
-                MessageBox.Show("Error checking if conquest files are patched (this is not a critical error): " + ex);
+                MessageBox.Show(UiText.Get("ErrCheckCampaign") + ex);
                 CBPLogger.GetInstance.Error("Error checking if conquest files are patched: " + ex);
                 return false;
             }
@@ -2379,7 +2379,7 @@ namespace CBPLauncher.Logic
             catch (Exception ex)
             {
                 //not a critical error - bad conquest files will still allow multiplayer
-                MessageBox.Show("Error checking version of patched conquest files (this is not a critical error): " + ex);
+                MessageBox.Show(UiText.Get("ErrCheckCampaignVersion") + ex);
                 CBPLogger.GetInstance.Error("Error checking version of patched conquest files: " + ex);
                 return false;
             }
@@ -2399,8 +2399,8 @@ namespace CBPLauncher.Logic
             catch (Exception ex)
             {
                 //some of the art files are actually essential - should not allow user to continue if they error here
-                MessageBox.Show("Error loading art files " + ex);
-                CBPLogger.GetInstance.Error("Error loading art files " + ex);
+                MessageBox.Show(UiText.Get("ErrLoadArt") + ex);
+                CBPLogger.GetInstance.Error(UiText.Get("ErrLoadArt") + ex);
                 LogManager.Shutdown();
                 Environment.Exit(-1);
             }
@@ -2429,7 +2429,7 @@ namespace CBPLauncher.Logic
             catch (Exception ex)
             {
                 CBPLogger.GetInstance.Error($"Error unloading files: {ex}");
-                MessageBox.Show($"Error unloading files: {ex}");
+                MessageBox.Show(string.Format(UiText.Get("ErrUnloadFiles"), ex));
                 LogManager.Shutdown();
                 Environment.Exit(-1);
             }
@@ -2507,8 +2507,8 @@ namespace CBPLauncher.Logic
                 }
                 catch (Exception ex)
                 {
-                    MessageBox.Show("Could not unload old CBP files automatically. Unable to continue. " + ex);
-                    CBPLogger.GetInstance.Error("Could not unload old CBP files automatically. Unable to continue. " + ex);
+                    MessageBox.Show(UiText.Get("ErrUnloadOldCbp") + ex);
+                    CBPLogger.GetInstance.Error(UiText.Get("ErrUnloadOldCbp") + ex);
                     LogManager.Shutdown();
                     Environment.Exit(-1);
                 }
@@ -2536,8 +2536,8 @@ namespace CBPLauncher.Logic
                 }
                 catch (Exception ex)
                 {
-                    MessageBox.Show("Problem backing up data files. " + ex);
-                    CBPLogger.GetInstance.Error("Problem backing up data files. " + ex);
+                    MessageBox.Show(UiText.Get("ErrBackUpData") + ex);
+                    CBPLogger.GetInstance.Error(UiText.Get("ErrBackUpData") + ex);
                     LogManager.Shutdown();
                     Environment.Exit(-1);
                 }
@@ -2559,7 +2559,7 @@ namespace CBPLauncher.Logic
                 }
                 catch (Exception ex)
                 {
-                    MessageBox.Show("Problem backing up non-data files: " + ex);
+                    MessageBox.Show(UiText.Get("ErrBackUpOther") + ex);
                     Environment.Exit(-1);
                 }
             }
@@ -2766,7 +2766,7 @@ namespace CBPLauncher.Logic
                         catch (Exception ex)
                         {
                             CBPLogger.GetInstance.Error($"Error generating lists / directly loading files: {ex}");
-                            MessageBox.Show($"Error generating lists / directly loading files: {ex}");
+                            MessageBox.Show(string.Format(UiText.Get("ErrDirectLoad"), ex));
                         }
 
                         if (Properties.Settings.Default.OptionalMaintain)
@@ -2788,14 +2788,14 @@ namespace CBPLauncher.Logic
                         {
                             Status = LauncherStatus.loadFailed;
                             CBPLogger.GetInstance.Error($"For some ungodly reason this part failed: {ex}");
-                            MessageBox.Show($"Error loading CBP: {ex}");
+                            MessageBox.Show(string.Format(UiText.Get("ErrLoadCbp"), ex));
                         }
                     }
                     catch (Exception ex)
                     {
                         Status = LauncherStatus.installFailed;
                         CBPLogger.GetInstance.Error($"For some ungodly reason this part failed: {ex}");
-                        MessageBox.Show($"Error installing CBP from Workshop files: {ex}");
+                        MessageBox.Show(string.Format(UiText.Get("ErrInstallWorkshop"), ex));
                     }
                 }
             }
@@ -2824,7 +2824,7 @@ namespace CBPLauncher.Logic
                 {
                     Status = LauncherStatus.loadFailed;
                     CBPLogger.GetInstance.Error($"Error loading CBP: {ex}");
-                    MessageBox.Show($"Error loading CBP: {ex}");
+                    MessageBox.Show(string.Format(UiText.Get("ErrLoadCbp"), ex));
                 }
             }
         }
@@ -2863,7 +2863,7 @@ namespace CBPLauncher.Logic
                         catch (Exception ex)
                         {
                             CBPLogger.GetInstance.Error($"Error directly unloading files: {ex}");
-                            MessageBox.Show($"Error directly unloading files: {ex}");
+                            MessageBox.Show(string.Format(UiText.Get("ErrDirectUnload"), ex));
                         }
 
                         Properties.Settings.Default.CBPUnloaded = true;
@@ -2875,7 +2875,7 @@ namespace CBPLauncher.Logic
                     }
                     else
                     {
-                        MessageBox.Show($"CBP Setup (patriots.exe) doesn't seem to be closing, so CBP Launcher will be closed.");
+                        MessageBox.Show(UiText.Get("SetupWillCloseLauncher"));
                         Status = LauncherStatus.unloadFailed;
                         CBPLogger.GetInstance.Error($"CBP Setup (patriots.exe) wasn't closing >:(");
                         LogManager.Shutdown();
@@ -2885,7 +2885,7 @@ namespace CBPLauncher.Logic
                 catch (Exception ex)
                 {
                     CBPLogger.GetInstance.Error($"Error unloading mod: {ex}");
-                    MessageBox.Show($"Error unloading mod: {ex}");
+                    MessageBox.Show(string.Format(UiText.Get("ErrUnloadMod"), ex));
                     Status = LauncherStatus.unloadFailed;
                 }
 
@@ -2899,14 +2899,14 @@ namespace CBPLauncher.Logic
                     catch (Exception ex)
                     {
                         CBPLogger.GetInstance.Error($"Error unloading Workshop mod: {ex}");
-                        MessageBox.Show($"Error unloading Workshop mod: {ex}");
+                        MessageBox.Show(string.Format(UiText.Get("ErrUnloadWorkshop"), ex));
                         Status = LauncherStatus.unloadFailed;
                     }
                 }
             }
             else
             {
-                MessageBox.Show($"CBP is already unloaded.");
+                MessageBox.Show(UiText.Get("AlreadyUnloaded"));
             }
         }
 
@@ -2980,7 +2980,7 @@ namespace CBPLauncher.Logic
                 }
                 catch (Exception ex)
                 {
-                    MessageBox.Show($"Error reading registry: {ex}");
+                    MessageBox.Show(string.Format(UiText.Get("ErrReadRegistry"), ex));
                     CBPLogger.GetInstance.Error($"Error reading registry: {ex}");
                     LogManager.Shutdown();
                     Environment.Exit(0); // for now, if a core part of the program fails then it needs to close to prevent broken but user-accessible functionality
@@ -3031,7 +3031,7 @@ namespace CBPLauncher.Logic
                         }
                         else
                         {
-                            MessageBox.Show("CBP Setup was not updated (if you rarely see this message you can probably ignore it)");
+                            MessageBox.Show(UiText.Get("SetupUpdateFailed"));
                             CBPLogger.GetInstance.Debug("CBP Setup was not updated.");
                         }
                     }
@@ -3071,8 +3071,8 @@ namespace CBPLauncher.Logic
             }
             catch (Exception ex)
             {
-                CBPLogger.GetInstance.Error("Error adding CBP icon to game name" + ex);
-                MessageBox.Show("Error adding CBP icon to game name" + ex);
+                CBPLogger.GetInstance.Error(UiText.Get("ErrAddGameIcon") + ex);
+                MessageBox.Show(UiText.Get("ErrAddGameIcon") + ex);
             }
         }
 
@@ -3092,8 +3092,8 @@ namespace CBPLauncher.Logic
             }
             catch (Exception ex)
             {
-                CBPLogger.GetInstance.Error("Error removing CBP icon from game name" + ex);
-                MessageBox.Show("Error removing CBP icon from game name" + ex);
+                CBPLogger.GetInstance.Error(UiText.Get("ErrRemoveGameIcon") + ex);
+                MessageBox.Show(UiText.Get("ErrRemoveGameIcon") + ex);
             }
         }
 
@@ -3261,8 +3261,8 @@ namespace CBPLauncher.Logic
                     }
                     catch (Exception ex)
                     {
-                        CBPLogger.GetInstance.Error("Error updating menu tooltips: " + ex);
-                        MessageBox.Show("Error updating menu tooltips: " + ex);
+                        CBPLogger.GetInstance.Error(UiText.Get("ErrUpdateTooltips") + ex);
+                        MessageBox.Show(UiText.Get("ErrUpdateTooltips") + ex);
                     }
                 }
             });
@@ -3291,7 +3291,7 @@ namespace CBPLauncher.Logic
             //return config + config2 + primary + primary2 + secondary + secondary2 + optional + optional2 + plugin + plugin2;
 
             // TODO The Alpha 10+ format doesn't current support GUI-level customization of the install
-            return "Community Balance/Bugfix Patch Alpha 11 (CBPa11) active.";
+            return UiText.Get("CbpActiveInMainMenu");
         }
 
         private string GenerateOtherMenuText()
@@ -3299,7 +3299,7 @@ namespace CBPLauncher.Logic
             //return "CBP is enabled. Configuration: " + TooltipConfig() + ". See main menu for more details.";
 
             // TODO The Alpha 10+ format doesn't current support GUI-level customization of the install
-            return "CBP Alpha 11 (a11) active.";
+            return UiText.Get("CbpActiveInLobby");
         }
 
         //private string TooltipConfig()
@@ -3660,7 +3660,7 @@ namespace CBPLauncher.Logic
             CheckCurrentPath();
 
             // title, description, compatibility (optional changes are currently all compatible)
-            OptTitle = "Asian Attack Helicopter (texture)";
+            OptTitle = UiText.Get("OptionalHelicopter");
             OptDescription = "In the original 2003 RoN release, Asian Attack Helicopters used a black texture. In T&P, this graphics entry was replaced with a new skin for a Russian version of the unit, "
                 + "so East-Asian nations ended up using the default unit skin. The game supports having both the Russian and Asian unit skins at the same time, so it's unclear why the Asian skin was removed. "
                 + "This change restores the removed unit skin for Asian nations. Other nations are not affected.";
@@ -3697,7 +3697,7 @@ namespace CBPLauncher.Logic
             CheckCurrentPath();
 
             // title, description, compatibility (optional changes are currently all compatible)
-            OptTitle = "Modernised Emotes (texture)";
+            OptTitle = UiText.Get("OptionalEmotes");
             OptDescription = "In the original 2003 RoN release, a number of emotes/emoticons are available. These were removed in T&P for unknown reasons, but are restored by default in CBP. "
                 + "This change replaces those original emotes/emoticons with more modern equivalents from the Twitter emoji set.";
             OptCompatibility = "This change is fully multiplayer-compatible.";
@@ -3734,7 +3734,7 @@ namespace CBPLauncher.Logic
             CheckCurrentPath();
 
             // title, description, compatibility (optional changes are currently all compatible)
-            OptTitle = "Reduce Visual Intensity of Radar Jamming Effect (texture)";
+            OptTitle = UiText.Get("OptionalRadar");
             OptDescription = "Despite the radar jamming effect using identical textures in both EE and non-EE versions of RoN, there seems to be a graphics bug (I think it's a bug with EE's shaders) "
                 + "which causes some effects such as radar jamming and nuke detonations to be pure white and substantially more prominent than originally intended. "
                 + "This change modifies the jamming texture to somewhat reduce (but not remove) its intensity because of this bug.";
@@ -3772,7 +3772,7 @@ namespace CBPLauncher.Logic
             CheckCurrentPath();
 
             // title, description, compatibility (optional changes are currently all compatible)
-            OptTitle = "Modern Asian Spy (model + texture)";
+            OptTitle = UiText.Get("OptionalSpy");
             OptDescription = "In the original 2003 RoN release, all Spies gain a new look in the later ages. In T&P this was removed for the modern Asian Spy. "
                 + "That original texture has significant visibility issues, particularly in snowy terrain, and so this may have been intentionally removed for gameplay reasons. "
                 + "The original (removed) texture has been enhanced with lots of contrast and visbility so that Asian nations can have their own modern Spy again (if you want it!)."
@@ -3810,7 +3810,7 @@ namespace CBPLauncher.Logic
         {
             CheckCurrentPath();
 
-            OptTitle = "All Optional Changes Configured!";
+            OptTitle = UiText.Get("OptionalDone");
             OptDescription = "";
             OptCompatibility = "";
 
@@ -3889,7 +3889,7 @@ namespace CBPLauncher.Logic
             catch (Exception ex)
             {
                 CBPLogger.GetInstance.Error($"Error maintaining optional changes: {ex}");
-                MessageBox.Show($"Error maintaining optional changes: {ex}");
+                MessageBox.Show(string.Format(UiText.Get("ErrKeepChoices"), ex));
             }
         }
 
@@ -3905,7 +3905,7 @@ namespace CBPLauncher.Logic
             CBPLogger.GetInstance.Info("Settings reset.");
             if (showMessage)
             {
-                MessageBox.Show($"Settings reset. Please restart program to load default settings.");
+                MessageBox.Show(UiText.Get("SettingsReset"));
             }    
         }
 
@@ -4051,7 +4051,7 @@ namespace CBPLauncher.Logic
                 // User cancelled
                 if (newPath == "filepath" || string.IsNullOrEmpty(newPath)) // The cancel button returns a 0-length string
                 {
-                    MessageBox.Show("No action taken.");
+                    MessageBox.Show(UiText.Get("NoActionShort"));
                     return;
                 }
 
@@ -4069,7 +4069,7 @@ namespace CBPLauncher.Logic
                                + "The path needs to be the folder that riseofnations.exe is located in (but not including the executable itself in that path)."
                                + "\n\nWould you like to try entering a path again?";
 
-                if (MessageBox.Show(message, "Invalid Path", MessageBoxButton.YesNo) == MessageBoxResult.No)
+                if (MessageBox.Show(message, UiText.Get("InvalidPath"), MessageBoxButton.YesNo) == MessageBoxResult.No)
                 {
                     CBPLogger.GetInstance.Warning("RoN path override provided by user was not valid.");
                     return;
@@ -4109,13 +4109,13 @@ namespace CBPLauncher.Logic
                     else
                     {
                         CBPLogger.GetInstance.Warning("CBP Setup was still running when restoring launcher, so no action has been taken.");
-                        MessageBox.Show("Minor error: CBP Setup seems to still be running so no action has been taken (but this might make the checkbox seem wonky until CBP Launcher is restarted).");
+                        MessageBox.Show(UiText.Get("SetupStillRunning"));
                     }
                 }
                 catch (Exception ex)
                 {
-                    CBPLogger.GetInstance.Error("Error restoring original launcher: " + ex);
-                    MessageBox.Show("Error restoring original launcher: " + ex);
+                    CBPLogger.GetInstance.Error(UiText.Get("ErrRestoreLauncher") + ex);
+                    MessageBox.Show(UiText.Get("ErrRestoreLauncher") + ex);
                 }
             }
 
@@ -4136,13 +4136,13 @@ namespace CBPLauncher.Logic
                     else
                     {
                         CBPLogger.GetInstance.Warning("CBP Setup was still running when replacing launcher, so no action has been taken.");
-                        MessageBox.Show("Minor error: CBP Setup seems to still be running so no action has been taken (but this might make the checkbox seem wonky until CBP Launcher is restarted).");
+                        MessageBox.Show(UiText.Get("SetupStillRunning"));
                     }
                 }
                 catch (Exception ex)
                 {
-                    CBPLogger.GetInstance.Error("Error replacing original launcher: " + ex);
-                    MessageBox.Show("Error replacing original launcher: " + ex);
+                    CBPLogger.GetInstance.Error(UiText.Get("ErrReplaceLauncher") + ex);
+                    MessageBox.Show(UiText.Get("ErrReplaceLauncher") + ex);
                 }
             }
         }
@@ -4267,7 +4267,7 @@ namespace CBPLauncher.Logic
                 }
                 else if ((versionExists == true) && (abortArchive == false))
                 {
-                    if (MessageBox.Show("An archive was found with the same name as the current version. Do you want to make a new archive of this version but with a (2) at the end? Otherwise no archive will be made, and the current version will not be changed.", "Existing Archive Found", MessageBoxButton.YesNo) == MessageBoxResult.Yes)
+                    if (MessageBox.Show(UiText.Get("ExistingArchivePrompt"), UiText.Get("ExistingArchiveTitle"), MessageBoxButton.YesNo) == MessageBoxResult.Yes)
                     {
                         Version archiveVersion = new Version(localVersion);
                         string archiveVersionNew = VersionToString(archiveVersion);
@@ -4299,7 +4299,7 @@ namespace CBPLauncher.Logic
             {
                 Status = LauncherStatus.loadFailed;
                 CBPLogger.GetInstance.Error($"Error archiving previous CBP version: {ex}");
-                MessageBox.Show($"Error archiving previous CBP version: {ex}");
+                MessageBox.Show(string.Format(UiText.Get("ErrArchivePrevious"), ex));
             }
         }
 
@@ -4337,8 +4337,8 @@ namespace CBPLauncher.Logic
             }
             catch (Exception ex)
             {
-                MessageBox.Show("Error while generating lists: " + ex);
-                CBPLogger.GetInstance.Error("Error while generating lists: " + ex);
+                MessageBox.Show(UiText.Get("ErrGenerateLists") + ex);
+                CBPLogger.GetInstance.Error(UiText.Get("ErrGenerateLists") + ex);
                 LogManager.Shutdown();
                 Environment.Exit(-1);
             }
@@ -4604,7 +4604,7 @@ namespace CBPLauncher.Logic
             catch (Exception ex)
             {
                 CBPLogger.GetInstance.Error($"Migration failed: {ex}");
-                MessageBox.Show($"Migration failed: {ex}");
+                MessageBox.Show(string.Format(UiText.Get("ErrMigration"), ex));
                 LogManager.Shutdown();
                 Environment.Exit(0);
             }
@@ -4693,7 +4693,7 @@ namespace CBPLauncher.Logic
             catch (Exception ex)
             {
                 CBPLogger.GetInstance.Error($"CBP install failed: {ex}");
-                MessageBox.Show($"CBP install failed: {ex}");
+                MessageBox.Show(string.Format(UiText.Get("ErrInstallCbp"), ex));
                 LogManager.Shutdown();
                 Environment.Exit(0);
             }
@@ -4820,13 +4820,13 @@ namespace CBPLauncher.Logic
                         }
                     }
 
-                    MessageBox.Show($"Successfully installed {subFolderName}");
+                    MessageBox.Show(string.Format(UiText.Get("InstalledVersion"), subFolderName));
                     CBPLogger.GetInstance.Info($"Installed {subFolderName}");
                 }
                 catch (Exception ex)
                 {
                     CBPLogger.GetInstance.Error($"Install failed: {ex}");
-                    MessageBox.Show($"Install failed: {ex}");
+                    MessageBox.Show(string.Format(UiText.Get("ErrInstall"), ex));
                 }
             }
             else
@@ -4932,7 +4932,7 @@ namespace CBPLauncher.Logic
                 }
                 else
                 {
-                    MessageBox.Show("CBP Setup could not be updated (if you very rarely see this message you can probably ignore it)");
+                    MessageBox.Show(UiText.Get("SetupCouldNotUpdate"));
                     CBPLogger.GetInstance.Debug("CBP Setup was not updated.");
                 }
             }

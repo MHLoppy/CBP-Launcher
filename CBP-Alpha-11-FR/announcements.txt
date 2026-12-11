@@ -1,0 +1,5 @@
+[b]2026-10-31[/b]
+Une mise à jour, probablement de Steam, semble parfois empêcher le lancement de Rise of Nations. Le problème est indépendant de CBP. En attendant une solution, arrêtez le processus du jeu, puis relancez-le.
+
+[b]2026-08-18[/b]
+L’importante correction des scripts de Conquête du monde dans Alpha 11 peut entraîner des problèmes avec les traductions tierces. Les traductions officielles devraient fonctionner comme auparavant.

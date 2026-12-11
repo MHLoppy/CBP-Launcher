@@ -1,6 +1,6 @@
 ﻿<UserControl x:Class="CBPLauncher.Skins.ClassicPlusMini"
              xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
-             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:loc="clr-namespace:CBPLauncher" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
              xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
              xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
              xmlns:local="clr-namespace:CBPLauncher.Skins"
@@ -47,7 +47,7 @@
                 </Grid.RowDefinitions>
 
                 <!-- way above the logo box -->
-                <Label Content="Checking for updates..." Foreground="#f8f8f8" Margin="0,-30,-15,0" HorizontalAlignment="Center" FontSize="22" FontWeight="SemiBold" Visibility="Hidden">
+                <Label Content="{loc:UiText CheckingUpdates}" Foreground="#f8f8f8" Margin="0,-30,-15,0" HorizontalAlignment="Center" FontSize="22" FontWeight="SemiBold" Visibility="Hidden">
                     <Label.Effect>
                         <DropShadowEffect ShadowDepth="0" BlurRadius="5"/>
                     </Label.Effect>
@@ -55,7 +55,7 @@
 
                 <!-- above the logo box (but not counting the FAR above logo box stuff) -->
                 <!-- This button is intended to be enabled when user enables *not* auto-updating CBP -->
-                <Button Content="Update?" HorizontalAlignment="Left" Margin="93,4,0,0" VerticalAlignment="Top" Width="70" Height="17" Padding="0,0,0,0" Visibility="Hidden"/>
+                <Button Content="{loc:UiText UpdateQuestion}" HorizontalAlignment="Left" Margin="93,4,0,0" VerticalAlignment="Top" Width="70" Height="17" Padding="0,0,0,0" Visibility="Hidden"/>
 
                 <!-- logo in box -->
                 <Grid Panel.ZIndex="100" Width="189" Height="187" Margin="15,0,0,22" Visibility="{Binding SpinnerActive, Converter={StaticResource BoolToVis}}">

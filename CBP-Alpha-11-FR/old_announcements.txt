@@ -1,0 +1,14 @@
+[b]2026-04-30[/b]
+La préversion 4 de CBP (PR4) est disponible dans l’onglet « Autres… ».
+[br][/br]
+[b]2026-03-21[/b]
+Depuis le changement de format d’Alpha 10, utilisez la version EE pour la plupart des autres mods. Pour lire une partie enregistrée sous CBP, utilisez la même version majeure de CBP.
+[br][/br]
+[b]2026-03-21[/b]
+Le système d’extensions actuel et plusieurs options du lanceur ont été désactivés.
+[br][/br]
+[b]2025-12-09[/b]
+Le système d’extensions actuel sera retiré au début de 2026.
+[br][/br]
+[b]2025-12-09[/b]
+À partir d’Alpha 10, CBP prend uniquement en charge la dernière version de Rise of Nations: Extended Edition.

@@ -1,11 +1,11 @@
 ﻿<Window x:Class="CBPLauncher.Skins.OptionalChangeWindow"
         xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
-        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:loc="clr-namespace:CBPLauncher" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
         xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:CBPLauncher.Skins"
         mc:Ignorable="d"
-        Title="CBP Optional Changes" Height="550" Width="860"
+        Title="{loc:UiText OptionalChangesTitle}" Height="550" Width="860"
         WindowStyle="None"
         ResizeMode="CanMinimize"
         MouseDown="Window_MouseDown"
@@ -37,7 +37,7 @@
         <!-- change preview -->
         <StackPanel Margin="25,25,210,0">
             <Image Name="PreviewImage" Source="{Binding OptPreview}" Height="125" Width="160" HorizontalAlignment="Center" Margin="0,0,0,0" Stretch="Uniform" RenderOptions.BitmapScalingMode="Fant"/>
-            <TextBlock Text="Preview of intended change" FontStyle="Italic" HorizontalAlignment="Center" Margin="0,3,0,0"/>
+            <TextBlock Text="{loc:UiText ChangePreview}" FontStyle="Italic" HorizontalAlignment="Center" Margin="0,3,0,0"/>
         </StackPanel>
 
         <!-- just a basic separator - honestly a border is probably not an efficient way to do this but it's probably so minor as to not matter-->
@@ -51,21 +51,21 @@
             </Grid.ColumnDefinitions>
             <StackPanel Grid.Column="0" Margin="5,0,5,0">
                 <!-- the existing option (left) -->
-                <TextBlock Text="Current image (CBP):" FontSize="13" HorizontalAlignment="Center" Margin="0,10,0,0" FontWeight="SemiBold"/>
+                <TextBlock Text="{loc:UiText CurrentImage}" FontSize="13" HorizontalAlignment="Center" Margin="0,10,0,0" FontWeight="SemiBold"/>
                 <Image Name="OldImage" Margin="0,3,0,0" Source="{Binding OptCurrent}" RenderOptions.BitmapScalingMode="Fant"/>
-                <Button Command="{Binding OptionalCurrentCommand}" Margin="0,10,0,0" Content="Keep existing image" HorizontalAlignment="Center" Height="30" FontSize="16" Padding="5,0,5,0"/>
+                <Button Command="{Binding OptionalCurrentCommand}" Margin="0,10,0,0" Content="{loc:UiText KeepImage}" HorizontalAlignment="Center" Height="30" FontSize="16" Padding="5,0,5,0"/>
             </StackPanel>
             <StackPanel Grid.Column="1" Margin="5,0,5,0">
                 <!-- the replacement option (right) -->
-                <TextBlock Text="Default image (CBP):" FontSize="13" HorizontalAlignment="Center" Margin="0,10,0,0" FontWeight="SemiBold"/>
+                <TextBlock Text="{loc:UiText DefaultImage}" FontSize="13" HorizontalAlignment="Center" Margin="0,10,0,0" FontWeight="SemiBold"/>
                 <Image Name="OriginalImage" Margin="0,3,0,0" Source="{Binding OptOriginal}" RenderOptions.BitmapScalingMode="Fant"/>
-                <Button Command="{Binding OptionalDefaultCommand}" Margin="0,10,0,0" Content="Restore default image" HorizontalAlignment="Center" Height="30" FontSize="16" Padding="5,0,5,0"/>
+                <Button Command="{Binding OptionalDefaultCommand}" Margin="0,10,0,0" Content="{loc:UiText RestoreImage}" HorizontalAlignment="Center" Height="30" FontSize="16" Padding="5,0,5,0"/>
             </StackPanel>
             <StackPanel Grid.Column="2" Margin="5,0,5,0">
                 <!-- the replacement option (right) -->
-                <TextBlock Text="Replacement image (CBP only):" FontSize="13" HorizontalAlignment="Center" Margin="0,10,0,0" FontWeight="SemiBold"/>
+                <TextBlock Text="{loc:UiText ReplacementImageLabel}" FontSize="13" HorizontalAlignment="Center" Margin="0,10,0,0" FontWeight="SemiBold"/>
                 <Image Name="NewImage" Margin="0,3,0,0" Source="{Binding OptReplacement}" RenderOptions.BitmapScalingMode="Fant"/>
-                <Button Command="{Binding OptionalReplacementCommand}" Margin="0,10,0,0" Content="Use replacement image" HorizontalAlignment="Center" Height="30" FontSize="16" Padding="5,0,5,0"/>
+                <Button Command="{Binding OptionalReplacementCommand}" Margin="0,10,0,0" Content="{loc:UiText ReplacementImage}" HorizontalAlignment="Center" Height="30" FontSize="16" Padding="5,0,5,0"/>
             </StackPanel>
         </Grid>
 

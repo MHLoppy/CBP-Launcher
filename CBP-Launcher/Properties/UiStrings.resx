@@ -1,0 +1,547 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!--
+    Microsoft ResX Schema
+
+    Version 2.0
+
+    The primary goals of this format is to allow a simple XML format
+    that is mostly human readable. The generation and parsing of the
+    various data types are done through the TypeConverter classes
+    associated with the data types.
+
+    Example:
+
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+
+    There are any number of "resheader" rows that contain simple
+    name/value pairs.
+
+    Each data row contains a name, and value. The row also contains a
+    type or mimetype. Type corresponds to a .NET class that support
+    text/value conversion through the TypeConverter architecture.
+    Classes that don't support this are serialized and stored with the
+    mimetype set.
+
+    The mimetype is used for serialized objects, and tells the
+    ResXResourceReader how to depersist the object. This is currently not
+    extensible. For a given mimetype the value must be set accordingly:
+
+    Note - application/x-microsoft.net.object.binary.base64 is the format
+    that the ResXResourceWriter will generate, however the reader can
+    read any of the formats listed below.
+
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with
+            : System.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Other" xml:space="preserve">
+    <value>Other..</value>
+  </data>
+  <data name="OtherTab" xml:space="preserve">
+    <value> Other..</value>
+  </data>
+  <data name="HostedGameIcon" xml:space="preserve">
+    <value>Add CBP icon to games I host</value>
+  </data>
+  <data name="CheckDesync" xml:space="preserve">
+    <value>Check for B/T OoS</value>
+  </data>
+  <data name="CheckingUpdates" xml:space="preserve">
+    <value>Checking for updates...</value>
+  </data>
+  <data name="OptionalChanges" xml:space="preserve">
+    <value>Configure Optional Changes</value>
+  </data>
+  <data name="DefaultCbp" xml:space="preserve">
+    <value>Default to CBP</value>
+  </data>
+  <data name="DeleteOldVersions" xml:space="preserve">
+    <value>Delete (not archive) old CBP versions after updating</value>
+  </data>
+  <data name="DetectDesync" xml:space="preserve">
+    <value>Detect potential Bark/Trireme OoS bug on game launch</value>
+  </data>
+  <data name="FancyLogViewer" xml:space="preserve">
+    <value>Enable fancy log viewer</value>
+  </data>
+  <data name="WorkshopVersions" xml:space="preserve">
+    <value>Get these versions on Steam Workshop</value>
+  </data>
+  <data name="Install" xml:space="preserve">
+    <value>Install</value>
+  </data>
+  <data name="KeepImage" xml:space="preserve">
+    <value>Keep existing image</value>
+  </data>
+  <data name="KeepChoices" xml:space="preserve">
+    <value>Keep these choices every update</value>
+  </data>
+  <data name="Load" xml:space="preserve">
+    <value>Load</value>
+  </data>
+  <data name="Log" xml:space="preserve">
+    <value>Log</value>
+  </data>
+  <data name="ModManager" xml:space="preserve">
+    <value>Mod Manager</value>
+  </data>
+  <data name="OtherPath" xml:space="preserve">
+    <value>Override RoN path</value>
+  </data>
+  <data name="PatchNotes" xml:space="preserve">
+    <value>Patch Notes</value>
+  </data>
+  <data name="Plugins" xml:space="preserve">
+    <value>Plugins</value>
+  </data>
+  <data name="ResetSettings" xml:space="preserve">
+    <value>RESET ALL SETTINGS</value>
+  </data>
+  <data name="RestoreImage" xml:space="preserve">
+    <value>Restore default image</value>
+  </data>
+  <data name="RonDiscord" xml:space="preserve">
+    <value>RoN Discord</value>
+  </data>
+  <data name="ChangeSkin" xml:space="preserve">
+    <value>Swap to other skin</value>
+  </data>
+  <data name="Update" xml:space="preserve">
+    <value>Update</value>
+  </data>
+  <data name="UpdateQuestion" xml:space="preserve">
+    <value>Update?</value>
+  </data>
+  <data name="UsePrerelease" xml:space="preserve">
+    <value>Use CBP pre-release</value>
+  </data>
+  <data name="DefaultLauncher" xml:space="preserve">
+    <value>Use default RoN launcher, NOT CBP Launcher</value>
+  </data>
+  <data name="PrimaryData" xml:space="preserve">
+    <value>Use primary data files</value>
+  </data>
+  <data name="ReplacementImage" xml:space="preserve">
+    <value>Use replacement image</value>
+  </data>
+  <data name="SecondaryData" xml:space="preserve">
+    <value>Use secondary data files</value>
+  </data>
+  <data name="WorkshopPage" xml:space="preserve">
+    <value>Workshop Page</value>
+  </data>
+  <data name="Authors" xml:space="preserve">
+    <value>Author(s)</value>
+  </data>
+  <data name="CbpOptions" xml:space="preserve">
+    <value>CBP Options</value>
+  </data>
+  <data name="CurrentImage" xml:space="preserve">
+    <value>Current image (CBP):</value>
+  </data>
+  <data name="DefaultImage" xml:space="preserve">
+    <value>Default image (CBP):</value>
+  </data>
+  <data name="WorkshopVersionsLink" xml:space="preserve">
+    <value>Get these versions via Steam Workshop</value>
+  </data>
+  <data name="LauncherOptions" xml:space="preserve">
+    <value>Launcher Options</value>
+  </data>
+  <data name="MaxLogs" xml:space="preserve">
+    <value>Max # of logs:</value>
+  </data>
+  <data name="On" xml:space="preserve">
+    <value>On</value>
+  </data>
+  <data name="OpenSteam" xml:space="preserve">
+    <value>Open in Steam</value>
+  </data>
+  <data name="OpenBrowser" xml:space="preserve">
+    <value>Open in browser</value>
+  </data>
+  <data name="PluginName" xml:space="preserve">
+    <value>Plugin Name</value>
+  </data>
+  <data name="Prerelease1" xml:space="preserve">
+    <value>Pre-Release 1 (PR1)</value>
+  </data>
+  <data name="Prerelease2" xml:space="preserve">
+    <value>Pre-Release 2 (PR2)</value>
+  </data>
+  <data name="Prerelease3" xml:space="preserve">
+    <value>Pre-Release 3 (PR3)</value>
+  </data>
+  <data name="Prerelease4" xml:space="preserve">
+    <value>Pre-Release 4 (PR4)</value>
+  </data>
+  <data name="ChangePreview" xml:space="preserve">
+    <value>Preview of intended change</value>
+  </data>
+  <data name="ReplacementImageLabel" xml:space="preserve">
+    <value>Replacement image (CBP only):</value>
+  </data>
+  <data name="DeprecatedPlugins" xml:space="preserve">
+    <value>The current plugins system has been deprecated.</value>
+  </data>
+  <data name="LogsWorkInProgress" xml:space="preserve">
+    <value>logs are WIP, right now it doesn't seem to be working but I'm working on fixing that</value>
+  </data>
+  <data name="WhenLoaded" xml:space="preserve">
+    <value>when CBP is loaded...</value>
+  </data>
+  <data name="OptionalChangesTitle" xml:space="preserve">
+    <value>CBP Optional Changes</value>
+  </data>
+  <data name="GitHubTooltip" xml:space="preserve">
+    <value>Open CBP Launcher's GitHub page in external browser.</value>
+  </data>
+  <data name="WorkshopTooltip" xml:space="preserve">
+    <value>Open CBP's Steam Workshop page in external browser.</value>
+  </data>
+  <data name="DiscordTooltip" xml:space="preserve">
+    <value>Open invite link for Rise of Nations community Discord server in external browser / Discord.</value>
+  </data>
+  <data name="IconTooltip" xml:space="preserve">
+    <value>The icon will also be removed when CBP is unloaded</value>
+  </data>
+  <data name="SecondaryTooltip" xml:space="preserve">
+    <value>These are data files that involve cosmetic changes and tooltip updates. There may be cosmetic errors if these are not loaded, but both gameplay and multiplayer sync are unaffected by these files.</value>
+  </data>
+  <data name="PrimaryTooltip" xml:space="preserve">
+    <value>These files are REQUIRED by CBP.</value>
+  </data>
+  <data name="PluginTooltip" xml:space="preserve">
+    <value>Whether the plugin/mod is compatible with CBP. If it isn't, CBP will need to be unloaded to use the plugin/mod.</value>
+  </data>
+  <data name="JunePatch" xml:space="preserve">
+    <value>PRESS FOR ONCE-OFF
+FIX FOR JUNE PATCH</value>
+  </data>
+  <data name="JunePatchCompact" xml:space="preserve">
+    <value>PRESS FOR&#32;
+ONCE-OFF&#32;
+FIX FOR&#32;
+JUNE PATCH</value>
+  </data>
+  <data name="Initializing" xml:space="preserve">
+    <value>Initializing...</value>
+  </data>
+  <data name="LaunchGame" xml:space="preserve">
+    <value>Launch Game</value>
+  </data>
+  <data name="LaunchGameAlternate" xml:space="preserve">
+    <value>Launch game</value>
+  </data>
+  <data name="CbpEnabled" xml:space="preserve">
+    <value>Ready: CBP enabled</value>
+  </data>
+  <data name="CbpDisabled" xml:space="preserve">
+    <value>Ready: CBP disabled</value>
+  </data>
+  <data name="PrereleaseEnabled" xml:space="preserve">
+    <value>Ready: CBP PR enabled</value>
+  </data>
+  <data name="OldCbpEnabled" xml:space="preserve">
+    <value>Ready: Old CBP enabled</value>
+  </data>
+  <data name="LoadError" xml:space="preserve">
+    <value>Error: unable to load CBP</value>
+  </data>
+  <data name="UnloadError" xml:space="preserve">
+    <value>Error: unable to unload CBP</value>
+  </data>
+  <data name="RetryUnload" xml:space="preserve">
+    <value>Retry Unload?</value>
+  </data>
+  <data name="RetryUpdate" xml:space="preserve">
+    <value>Retry Update?</value>
+  </data>
+  <data name="UpdateError" xml:space="preserve">
+    <value>Error: update failed</value>
+  </data>
+  <data name="InstallingLocal" xml:space="preserve">
+    <value>Installing CBP from local files...</value>
+  </data>
+  <data name="UpdatingLocal" xml:space="preserve">
+    <value>Installing update from local files...</value>
+  </data>
+  <data name="ConnectionCbp" xml:space="preserve">
+    <value>Connection issue (CBP loaded)</value>
+  </data>
+  <data name="ConnectionEe" xml:space="preserve">
+    <value>Connection issue (CBP not loaded)</value>
+  </data>
+  <data name="InstallationProblem" xml:space="preserve">
+    <value>Potential installation error</value>
+  </data>
+  <data name="SimpleLog" xml:space="preserve">
+    <value>Simple Log</value>
+  </data>
+  <data name="CheckTitle" xml:space="preserve">
+    <value>Checking title...</value>
+  </data>
+  <data name="ConfirmResetPrompt" xml:space="preserve">
+    <value>Are you sure you want to reset all settings?</value>
+  </data>
+  <data name="ConfirmResetTitle" xml:space="preserve">
+    <value>Confirm settings reset</value>
+  </data>
+  <data name="NoAction" xml:space="preserve">
+    <value>No action has been taken.</value>
+  </data>
+  <data name="NoActionShort" xml:space="preserve">
+    <value>No action taken.</value>
+  </data>
+  <data name="PathNotDetected" xml:space="preserve">
+    <value>Unable to detect RoN install</value>
+  </data>
+  <data name="InvalidPath" xml:space="preserve">
+    <value>Invalid Path</value>
+  </data>
+  <data name="OptionalHelicopter" xml:space="preserve">
+    <value>Asian Attack Helicopter (texture)</value>
+  </data>
+  <data name="OptionalEmotes" xml:space="preserve">
+    <value>Modernised Emotes (texture)</value>
+  </data>
+  <data name="OptionalRadar" xml:space="preserve">
+    <value>Reduce Visual Intensity of Radar Jamming Effect (texture)</value>
+  </data>
+  <data name="OptionalSpy" xml:space="preserve">
+    <value>Modern Asian Spy (model + texture)</value>
+  </data>
+  <data name="OptionalDone" xml:space="preserve">
+    <value>All Optional Changes Configured!</value>
+  </data>
+  <data name="CbpActiveInMainMenu" xml:space="preserve">
+    <value>Community Balance/Bugfix Patch Alpha 11 (CBPa11) active.</value>
+  </data>
+  <data name="CbpActiveInLobby" xml:space="preserve">
+    <value>CBP Alpha 11 (a11) active.</value>
+  </data>
+  <data name="AnnouncementsUnavailable" xml:space="preserve">
+    <value>Unable to load announcements.</value>
+  </data>
+  <data name="OldAnnouncementsUnavailable" xml:space="preserve">
+    <value>Unable to load old announcements.</value>
+  </data>
+  <data name="PatchNotesDetails" xml:space="preserve">
+    <value>For explanations and more details about these changes, check the full patch notes.</value>
+  </data>
+  <data name="PatchNotesDetailsPrefix" xml:space="preserve">
+    <value>For explanations and more details about these changes, check the </value>
+  </data>
+  <data name="PatchNotesFull" xml:space="preserve">
+    <value>full patch notes</value>
+  </data>
+  <data name="PatchNotesUnavailable" xml:space="preserve">
+    <value>Unable to load patch notes file (maybe CBP isn't loaded).</value>
+  </data>
+  <data name="ErrorAssigningPaths" xml:space="preserve">
+    <value>Error assigning paths (path 2):</value>
+  </data>
+  <data name="EnableDetailedLog" xml:space="preserve">
+    <value>Fancy log viewer enabled. CBP Launcher may need to be restarted for the change to be fully reflected.</value>
+  </data>
+  <data name="DisableDetailedLog" xml:space="preserve">
+    <value>Fancy log viewer disabled. CBP Launcher may need to be restarted for the change to be fully reflected.</value>
+  </data>
+  <data name="GameDirectoryUnknown" xml:space="preserve">
+    <value>RoN path could not be determined. Launcher will now close.</value>
+  </data>
+  <data name="ErrChangeData" xml:space="preserve">
+    <value>Error changing data files: </value>
+  </data>
+  <data name="ErrLoadData" xml:space="preserve">
+    <value>Error actually loading files: </value>
+  </data>
+  <data name="ErrLoadCampaign" xml:space="preserve">
+    <value>Error loading conquest files: </value>
+  </data>
+  <data name="ErrUnloadCampaign" xml:space="preserve">
+    <value>Error unloading conquest files (this is not a critical error) </value>
+  </data>
+  <data name="ErrCheckCampaign" xml:space="preserve">
+    <value>Error checking if conquest files are patched (this is not a critical error): </value>
+  </data>
+  <data name="ErrCheckCampaignVersion" xml:space="preserve">
+    <value>Error checking version of patched conquest files (this is not a critical error): </value>
+  </data>
+  <data name="ErrLoadArt" xml:space="preserve">
+    <value>Error loading art files </value>
+  </data>
+  <data name="ErrUnloadOldCbp" xml:space="preserve">
+    <value>Could not unload old CBP files automatically. Unable to continue. </value>
+  </data>
+  <data name="ErrBackUpData" xml:space="preserve">
+    <value>Problem backing up data files. </value>
+  </data>
+  <data name="ErrBackUpOther" xml:space="preserve">
+    <value>Problem backing up non-data files: </value>
+  </data>
+  <data name="SetupUpdateFailed" xml:space="preserve">
+    <value>CBP Setup was not updated (if you rarely see this message you can probably ignore it)</value>
+  </data>
+  <data name="ErrAddGameIcon" xml:space="preserve">
+    <value>Error adding CBP icon to game name</value>
+  </data>
+  <data name="ErrRemoveGameIcon" xml:space="preserve">
+    <value>Error removing CBP icon from game name</value>
+  </data>
+  <data name="ErrUpdateTooltips" xml:space="preserve">
+    <value>Error updating menu tooltips: </value>
+  </data>
+  <data name="SetupStillRunning" xml:space="preserve">
+    <value>Minor error: CBP Setup seems to still be running so no action has been taken (but this might make the checkbox seem wonky until CBP Launcher is restarted).</value>
+  </data>
+  <data name="ErrRestoreLauncher" xml:space="preserve">
+    <value>Error restoring original launcher: </value>
+  </data>
+  <data name="ErrReplaceLauncher" xml:space="preserve">
+    <value>Error replacing original launcher: </value>
+  </data>
+  <data name="ExistingArchiveTitle" xml:space="preserve">
+    <value>Existing Archive Found</value>
+  </data>
+  <data name="ExistingArchivePrompt" xml:space="preserve">
+    <value>An archive was found with the same name as the current version. Do you want to make a new archive of this version but with a (2) at the end? Otherwise no archive will be made, and the current version will not be changed.</value>
+  </data>
+  <data name="ErrGenerateLists" xml:space="preserve">
+    <value>Error while generating lists: </value>
+  </data>
+  <data name="SetupCouldNotUpdate" xml:space="preserve">
+    <value>CBP Setup could not be updated (if you very rarely see this message you can probably ignore it)</value>
+  </data>
+  <data name="ErrUnloadFiles" xml:space="preserve">
+    <value>Error unloading files: {0}</value>
+  </data>
+  <data name="ErrDirectLoad" xml:space="preserve">
+    <value>Error generating lists / directly loading files: {0}</value>
+  </data>
+  <data name="ErrLoadCbp" xml:space="preserve">
+    <value>Error loading CBP: {0}</value>
+  </data>
+  <data name="ErrInstallWorkshop" xml:space="preserve">
+    <value>Error installing CBP from Workshop files: {0}</value>
+  </data>
+  <data name="ErrDirectUnload" xml:space="preserve">
+    <value>Error directly unloading files: {0}</value>
+  </data>
+  <data name="SetupWillCloseLauncher" xml:space="preserve">
+    <value>CBP Setup (patriots.exe) doesn't seem to be closing, so CBP Launcher will be closed.</value>
+  </data>
+  <data name="ErrUnloadMod" xml:space="preserve">
+    <value>Error unloading mod: {0}</value>
+  </data>
+  <data name="ErrUnloadWorkshop" xml:space="preserve">
+    <value>Error unloading Workshop mod: {0}</value>
+  </data>
+  <data name="AlreadyUnloaded" xml:space="preserve">
+    <value>CBP is already unloaded.</value>
+  </data>
+  <data name="ErrReadRegistry" xml:space="preserve">
+    <value>Error reading registry: {0}</value>
+  </data>
+  <data name="ErrKeepChoices" xml:space="preserve">
+    <value>Error maintaining optional changes: {0}</value>
+  </data>
+  <data name="SettingsReset" xml:space="preserve">
+    <value>Settings reset. Please restart program to load default settings.</value>
+  </data>
+  <data name="ErrArchivePrevious" xml:space="preserve">
+    <value>Error archiving previous CBP version: {0}</value>
+  </data>
+  <data name="ErrMigration" xml:space="preserve">
+    <value>Migration failed: {0}</value>
+  </data>
+  <data name="ErrInstallCbp" xml:space="preserve">
+    <value>CBP install failed: {0}</value>
+  </data>
+  <data name="InstalledVersion" xml:space="preserve">
+    <value>Successfully installed {0}</value>
+  </data>
+  <data name="ErrInstall" xml:space="preserve">
+    <value>Install failed: {0}</value>
+  </data>
+</root>

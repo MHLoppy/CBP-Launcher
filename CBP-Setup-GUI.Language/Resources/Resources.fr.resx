@@ -117,14 +117,181 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
-  <data name="WarnLinuxUsersLog" type="System.Resources.ResXNullRef, System.Windows.Forms">
-    <value />
+  <data name="AutoConsentText" xml:space="preserve">
+    <value>Autoriser automatiquement les mises à jour et le démarrage</value>
   </data>
-  <data name="WarnLinuxUsersWarning" type="System.Resources.ResXNullRef, System.Windows.Forms">
-    <value />
+  <data name="CBPLCurrentlyRunning" xml:space="preserve">
+    <value>CBP Launcher est déjà en cours d’exécution. Fermez-le, puis relancez l’installation.</value>
+  </data>
+  <data name="CBPVersionFileNotFound" xml:space="preserve">
+    <value>Le fichier version.txt est introuvable. Si CBP est installé, reprenez les étapes de la première installation.</value>
+  </data>
+  <data name="ConsentIsCool" xml:space="preserve">
+    <value> (autorisation automatique activée)</value>
+  </data>
+  <data name="ConsentNeeded" xml:space="preserve">
+    <value>Autorisation requise</value>
+  </data>
+  <data name="ConsentNo" xml:space="preserve">
+    <value> (refusé)</value>
+  </data>
+  <data name="ConsentYes" xml:space="preserve">
+    <value> (accepté)</value>
+  </data>
+  <data name="CopyToRootConsent" xml:space="preserve">
+    <value>Autorisez-vous la copie de CBP Launcher dans le dossier du jeu ?</value>
+  </data>
+  <data name="CopyToRootError" xml:space="preserve">
+    <value>Impossible de copier CBP Launcher dans le dossier du jeu : </value>
+  </data>
+  <data name="DeletingFiles" xml:space="preserve">
+    <value>Mise à jour des fichiers terminée. Suppression des anciens fichiers…</value>
+  </data>
+  <data name="DeletingFilesError" xml:space="preserve">
+    <value>Impossible de supprimer les anciens fichiers.</value>
+  </data>
+  <data name="DLLDifference" xml:space="preserve">
+    <value>La version des fichiers de langue diffère de celle de l’installateur. Essayez de les mettre à jour en exécutant CBP Launcher.</value>
+  </data>
+  <data name="DLLOfferQuestion" xml:space="preserve">
+    <value>Voulez-vous essayer d’utiliser les fichiers de langue existants ?</value>
+  </data>
+  <data name="DLLPathError" xml:space="preserve">
+    <value>Impossible de vérifier les fichiers de langue.</value>
+  </data>
+  <data name="DLLSame" xml:space="preserve">
+    <value>Les fichiers de langue semblent à jour. Poursuite de l’installation…</value>
+  </data>
+  <data name="DLLUpdateFail" xml:space="preserve">
+    <value>Impossible de mettre à jour les fichiers de langue.</value>
+  </data>
+  <data name="DLLUpdateSuccess" xml:space="preserve">
+    <value>Fichiers de langue mis à jour.</value>
+  </data>
+  <data name="DoYouWantACTitle" xml:space="preserve">
+    <value>Autorisation automatique</value>
+  </data>
+  <data name="DoYouWantAutoConsent" xml:space="preserve">
+    <value>Voulez-vous autoriser automatiquement les mises à jour et le démarrage de CBP Launcher ? Si vous refusez, votre autorisation sera demandée à chaque fois.</value>
+  </data>
+  <data name="EnglishOverrideText" xml:space="preserve">
+    <value>Forcer l’affichage en anglais</value>
+  </data>
+  <data name="ErrorAlreadyRunning" xml:space="preserve">
+    <value>L’installateur de CBP semble déjà en cours d’exécution.</value>
+  </data>
+  <data name="ErrorFileNotFound" xml:space="preserve">
+    <value>Impossible de remplacer CBP Launcher : fichier introuvable.</value>
+  </data>
+  <data name="ErrorIO" xml:space="preserve">
+    <value>Impossible de remplacer CBP Launcher. Vérifiez le chemin et assurez-vous que l’ancienne version a été supprimée.</value>
+  </data>
+  <data name="ErrorPermissions" xml:space="preserve">
+    <value>Autorisations insuffisantes pour remplacer CBP Launcher. Essayez d’exécuter l’installateur en tant qu’administrateur.</value>
+  </data>
+  <data name="ErrorUnknown" xml:space="preserve">
+    <value>Une erreur inconnue est survenue lors du remplacement de CBP Launcher.</value>
+  </data>
+  <data name="FirstTimeRun" xml:space="preserve">
+    <value>Premier démarrage détecté. Les messages s’affichent plus lentement pour faciliter la lecture. Ce délai sera désactivé par défaut au prochain démarrage.</value>
+  </data>
+  <data name="FontSize" xml:space="preserve">
+    <value>Taille du texte</value>
+  </data>
+  <data name="FontSizeNotice" xml:space="preserve">
+    <value>Appuyez sur F9 pour régler la taille du texte (deux fois si nécessaire).</value>
+  </data>
+  <data name="FoundRootNo" xml:space="preserve">
+    <value>CBP Launcher est introuvable dans le dossier du jeu.</value>
+  </data>
+  <data name="FoundRootYes" xml:space="preserve">
+    <value>CBP Launcher a été trouvé dans le dossier du jeu.</value>
+  </data>
+  <data name="LocationCase0" xml:space="preserve">
+    <value>Le dossier actuel n’est pas pris en charge.</value>
+  </data>
+  <data name="LocationCase1" xml:space="preserve">
+    <value>Ce dossier semble être le dossier principal de Rise of Nations.</value>
+  </data>
+  <data name="LocationCase2" xml:space="preserve">
+    <value>Ce dossier semble être celui de la version standard de CBP dans le Workshop.</value>
+  </data>
+  <data name="LocationCase3" xml:space="preserve">
+    <value>Ce dossier semble être celui des mods locaux.</value>
+  </data>
+  <data name="LocationCase4" xml:space="preserve">
+    <value>Ce dossier semble être celui de la préversion de CBP dans le Workshop.</value>
+  </data>
+  <data name="LocationCaseDefault" xml:space="preserve">
+    <value>Impossible d’identifier le dossier actuel.</value>
+  </data>
+  <data name="LocationPathError" xml:space="preserve">
+    <value>Impossible de déterminer les chemins d’accès. Cette fenêtre se fermera dans 5 secondes.</value>
+  </data>
+  <data name="WarnLinuxUsersLog" xml:space="preserve">
+    <value>Système d’exploitation autre que Windows détecté.</value>
+  </data>
+  <data name="WarnLinuxUsersWarning" xml:space="preserve">
+    <value>Comme Rise of Nations, CBP ne prend pas officiellement en charge Linux. Certains joueurs ont réussi à le faire fonctionner, mais l’assistance en cas de problème est limitée.</value>
+  </data>
+  <data name="OldVersionRestore" xml:space="preserve">
+    <value>Tentative de restauration des anciennes versions…</value>
+  </data>
+  <data name="OldVersionRestoreError" xml:space="preserve">
+    <value>Impossible de restaurer les anciennes versions : </value>
+  </data>
+  <data name="ResetButtonText" xml:space="preserve">
+    <value>Réinitialiser</value>
+  </data>
+  <data name="SettingResetSuccess" xml:space="preserve">
+    <value>Paramètres réinitialisés. Les valeurs par défaut s’appliqueront au prochain démarrage.</value>
+  </data>
+  <data name="SlowModeButtonText" xml:space="preserve">
+    <value>Ralentir l’affichage des messages</value>
+  </data>
+  <data name="StartCBPL" xml:space="preserve">
+    <value>Tout est prêt. Démarrage de CBP Launcher…</value>
+  </data>
+  <data name="StartCBPLAlreadyRunning" xml:space="preserve">
+    <value>CBP Launcher est déjà en cours d’exécution. Fermez-le, puis réessayez.</value>
+  </data>
+  <data name="StartCBPLConsent" xml:space="preserve">
+    <value>Voulez-vous démarrer CBP Launcher ? Il permet d’activer, de désactiver et de configurer CBP.</value>
+  </data>
+  <data name="StartCBPLFail" xml:space="preserve">
+    <value>CBP Launcher semble ne pas avoir démarré.</value>
+  </data>
+  <data name="StartCBPLProblem" xml:space="preserve">
+    <value>Impossible de démarrer CBP Launcher : </value>
+  </data>
+  <data name="StartCBPLSuccess" xml:space="preserve">
+    <value>CBP Launcher est en cours d’exécution. Installation terminée.</value>
   </data>
   <data name="StartupLanguageDetected" xml:space="preserve">
-    <value>La communauté n'a pas fourni de traductions en français.</value>
+    <value>Le français est chargé.</value>
+  </data>
+  <data name="StartupMessage" xml:space="preserve">
+    <value>L’installateur va préparer ou mettre à jour CBP Launcher.</value>
+  </data>
+  <data name="UserNo" xml:space="preserve">
+    <value> (refusé)</value>
+  </data>
+  <data name="UserYes" xml:space="preserve">
+    <value> (accepté)</value>
+  </data>
+  <data name="UsingFallbackLanguage" xml:space="preserve">
+    <value>(Langue du système indisponible. Affichage en anglais.)</value>
+  </data>
+  <data name="VersionCheckDifferent" xml:space="preserve">
+    <value>Le dossier du jeu et le Workshop contiennent des versions différentes de CBP Launcher. Voulez-vous mettre le lanceur à jour ?</value>
+  </data>
+  <data name="VersionCheckFail" xml:space="preserve">
+    <value>Impossible de comparer les versions. Vérifiez que les fichiers du Workshop sont présents.</value>
+  </data>
+  <data name="VersionCheckSame" xml:space="preserve">
+    <value>La version de CBP Launcher dans le dossier du jeu correspond à celle du Workshop. Poursuite de l’installation…</value>
+  </data>
+  <data name="WindowWillClose" xml:space="preserve">
+    <value>Cette fenêtre se fermera dans 5 secondes.</value>
   </data>
 </root>

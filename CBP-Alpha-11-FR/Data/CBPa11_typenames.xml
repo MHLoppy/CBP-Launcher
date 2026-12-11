@@ -1,0 +1,580 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- edited by MHLoppy for Community Balance Patch https://steamcommunity.com/sharedfiles/filedetails/?id=2287791153 -->
+<!-- CBP 2.11.00.00 (Alpha 11) -->
+<!-- edited with XML Spy v4.4 U (http://www.xmlspy.com) by Scott Lewis (Big Huge Games) -->
+<!-- edited with XMLSPY v5 rel. 2 U (http://www.xmlspy.com) by XMLSPY 5 Professional Ed. Release 2 (Big Huge Games) -->
+<!--LOCALIZATION -->
+<!--LOCALIZATION -->
+<!--LOCALIZATION: All STRING elements.-->
+<!--LOCALIZATION -->
+<!--LOCALIZATION -->
+<ROOT>
+	<AGES>
+		<STRING hash="8843171" needed="1">Âge classique</STRING>
+		<STRING hash="6818848" needed="1">Moyen Âge</STRING>
+		<STRING hash="7683271" needed="1">Âge de la poudre</STRING>
+		<STRING hash="13782908" needed="1">Âge des lumières</STRING>
+		<STRING hash="9696711" needed="1">Âge industriel</STRING>
+		<STRING hash="4270575" needed="1">Âge moderne</STRING>
+		<STRING hash="11109641" needed="1">Âge de l'information</STRING>
+	</AGES>
+	<TECHS>
+		<STRING hash="7422563" needed="1">Écrit</STRING>
+		<STRING hash="7558886" needed="1">Mathématiques</STRING>
+		<STRING hash="4209181" needed="1">Chimie</STRING>
+		<STRING hash="10931720" needed="1">Lois de la nature</STRING>
+		<STRING hash="7436541" needed="1">Électricité</STRING>
+		<STRING hash="7373131" needed="1">Électronique</STRING>
+		<STRING hash="12979145" needed="1">Informatisation</STRING>
+		<STRING hash="1692249" needed="1">Troc</STRING>
+		<STRING hash="2317946" needed="1">Système monétaire</STRING>
+		<STRING hash="1055307" needed="1">Commerce</STRING>
+		<STRING hash="8189112" needed="1">Mercantilisme</STRING>
+		<STRING hash="2772098" needed="1">Finances</STRING>
+		<STRING hash="8662151" needed="1">Chaîne de montage</STRING>
+		<STRING hash="10212836" needed="1">Mondialisation</STRING>
+		<STRING hash="5616641" needed="1">Ville État</STRING>
+		<STRING hash="1455381" needed="1">Empire</STRING>
+		<STRING hash="4168087" needed="1">Féodalisme</STRING>
+		<STRING hash="7124203" needed="1">Droit divin</STRING>
+		<STRING hash="7851435" needed="1">Constitution</STRING>
+		<STRING hash="6478898" needed="1">Pouvoir suprême</STRING>
+		<STRING hash="17211729" needed="1">Droit international</STRING>
+		<STRING hash="10578054" needed="1">L'art de la guerre</STRING>
+		<STRING hash="6849444" needed="1">Mercenaires</STRING>
+		<STRING hash="8563678" needed="1">Armée prête au combat</STRING>
+		<STRING hash="8048945" needed="1">Conscription</STRING>
+		<STRING hash="10185392" needed="1">Levée en masse</STRING>
+		<STRING hash="10290156" needed="1">Nation armée</STRING>
+		<STRING hash="16302664" needed="1">Service sélectif</STRING>
+	</TECHS>
+	<MISC>
+		<STRING hash="9426192" needed="1">Bouclier anti-missile</STRING>
+		<STRING hash="30604825" needed="1">Intelligence artificielle</STRING>
+		<STRING hash="16526569" needed="1">Prospérité mondiale</STRING>
+		<STRING hash="13424671" needed="1">Gouvernement du monde</STRING>
+		<STRING hash="3073683" needed="1">Tactiques</STRING>
+		<STRING hash="5502441" needed="1">Opérations</STRING>
+		<STRING hash="3277741" needed="1">Stratégie</STRING>
+		<STRING hash="2820121" needed="1">Religion</STRING>
+		<STRING hash="4969036" needed="1">Monothéisme</STRING>
+		<STRING hash="10952500" needed="1">Existentialisme</STRING>
+		<STRING hash="3410006" needed="1">Imposition</STRING>
+		<STRING hash="4575496" needed="1">Vassalité</STRING>
+		<STRING hash="14255071" needed="1">Contrat social</STRING>
+		<STRING hash="5809773" needed="1">Impôt sur le revenu</STRING>
+		<STRING hash="9957886" needed="1">Fortification</STRING>
+		<STRING hash="6780593" needed="1">Bombardement</STRING>
+		<STRING hash="17966690" needed="1">Réserves stratégiques</STRING>
+		<STRING hash="5757926" needed="1">Allégeance</STRING>
+		<STRING hash="10825577" needed="1">Serment d'allégeance</STRING>
+		<STRING hash="5321711" needed="1">Patriotisme</STRING>
+		<STRING hash="6842975" needed="1">Nationalisme</STRING>
+		<STRING hash="8429887" needed="1">Construction</STRING>
+		<STRING hash="8406841" needed="1">Architecture</STRING>
+		<STRING hash="5867465" needed="1">Ingénierie</STRING>
+		<STRING hash="6504674" needed="1">Science des plantes</STRING>
+		<STRING hash="3060060" needed="1">Médecine</STRING>
+		<STRING hash="14777164" needed="1">Industrie pharmaceutique</STRING>
+		<STRING hash="1660645" needed="1">Raid</STRING>
+		<STRING hash="1722154" needed="1">Approvisionnement</STRING>
+		<STRING hash="4572512" needed="1">Logistique</STRING>
+		<STRING hash="4346421" needed="1">Charpenterie</STRING>
+		<STRING hash="13894977" needed="1">Exploitation forestière</STRING>
+		<STRING hash="3938041" needed="1">Usine de papier</STRING>
+		<STRING hash="6797357" needed="1">Agriculture</STRING>
+		<STRING hash="9608007" needed="1">Assolement</STRING>
+		<STRING hash="9355065" needed="1">Industrie alimentaire</STRING>
+		<STRING hash="3959017" needed="1">Alphabétisme</STRING>
+		<STRING hash="10082689" needed="1">Presse à imprimer</STRING>
+		<STRING hash="15111817" needed="1">Méthode scientifique</STRING>
+		<STRING hash="29708143" needed="1">Recherche institutionnelle</STRING>
+		<STRING hash="11227186" needed="1">Superordinateurs</STRING>
+		<STRING hash="7771103" needed="1">Alliages</STRING>
+		<STRING hash="7639625" needed="1">Coulage à froid</STRING>
+		<STRING hash="895218" needed="1">Acier</STRING>
+		<STRING hash="4006343" needed="1">Despotisme</STRING>
+		<STRING hash="3833320" needed="1">République</STRING>
+		<STRING hash="3752145" needed="1">Monarchie</STRING>
+		<STRING hash="5495194" needed="1">Démocratie</STRING>
+		<STRING hash="4431157" needed="1">Socialisme</STRING>
+		<STRING hash="5553684" needed="1">Capitalisme</STRING>
+	</MISC>
+	<GOODS>
+		<STRING hash="564640" needed="1">Nourriture</STRING>
+		<STRING hash="1799276" needed="1">Bois</STRING>
+		<STRING hash="1700464" needed="1">Richesse</STRING>
+		<STRING hash="3520419" needed="1">Connaissance</STRING>
+		<STRING hash="1211192" needed="1">Metal</STRING>
+		<STRING hash="336002" needed="1">Pétrole</STRING>
+		<STRING hash="583548" needed="1">Poisson</STRING>
+		<STRING hash="1922011" needed="1">Reliques</STRING>
+		<STRING hash="578117" needed="1">Vin</STRING>
+		<STRING hash="2616402" needed="1">Papyrus</STRING>
+		<STRING hash="333260" needed="1">Teinture</STRING>
+		<STRING hash="593963" needed="1">Soie</STRING>
+		<STRING hash="1194455" needed="1">Épices</STRING>
+		<STRING hash="790674" needed="1">Sel</STRING>
+		<STRING hash="1583615" needed="1">Chevaux</STRING>
+		<STRING hash="2037823" needed="1">Caoutchouc</STRING>
+		<STRING hash="2346145" needed="1">Soufre</STRING>
+		<STRING hash="1137060" needed="1">Ambre</STRING>
+		<STRING hash="1571768" needed="1">Argent</STRING>
+		<STRING hash="3502615" needed="1">Tabac</STRING>
+		<STRING hash="1865394" needed="1">Marbre</STRING>
+		<STRING hash="683830" needed="1">Fourrures</STRING>
+		<STRING hash="1622088" needed="1">Coton</STRING>
+		<STRING hash="978052" needed="1">Bison</STRING>
+		<STRING hash="1536898" needed="1">Cuivre</STRING>
+		<STRING hash="3880631" needed="1">Paons</STRING>
+		<STRING hash="1690721" needed="1">Agrumes</STRING>
+		<STRING hash="1249341" needed="1">Sucre</STRING>
+		<STRING hash="3076733" needed="1">Diamants</STRING>
+		<STRING hash="619184" needed="1">Pierres précieuses</STRING>
+		<STRING hash="3029794" needed="1">Aluminium</STRING>
+		<STRING hash="1713625" needed="1">Baleines</STRING>
+		<STRING hash="3383353" needed="1">Obsidienne</STRING>
+		<STRING hash="642149" needed="1">Laine</STRING>
+		<STRING hash="788789" needed="1">Charbon</STRING>
+		<STRING hash="2481507" needed="1">Uranium</STRING>
+		<STRING hash="3274537" needed="1">Titane</STRING>
+		<STRING hash="1623896" needed="1">Bétail</STRING>
+		<STRING hash="611601" needed="1">Chiens</STRING>
+		<STRING hash="2338619" needed="1">Encens</STRING>
+		<STRING hash="3613460" needed="1">Huile d'olive</STRING>
+		<STRING hash="1673538" needed="1">Gypse</STRING>
+		<STRING hash="7644907" needed="1">Peaux de Castor</STRING>
+		<STRING hash="553030" needed="1">Or</STRING>
+		<STRING hash="382076" needed="1">Rhum</STRING>
+		<STRING hash="1296381" needed="1">Café</STRING>
+		<STRING hash="3000278" needed="1">Bananes</STRING>
+		<STRING hash="1696293" needed="1">Saumon</STRING>
+		<STRING hash="2833684" needed="1">Minerai de fer</STRING>
+		<STRING hash="1099045" needed="1">Maïs</STRING>
+		<STRING hash="2175628" needed="1">Chiens de traîneau</STRING>
+	</GOODS>
+	<BUILDS>
+		<STRING hash="5143517" needed="1">Village</STRING>
+		<STRING hash="5001885" needed="1">Ville</STRING>
+		<STRING hash="5116697" needed="1">Métropole</STRING>
+		<STRING hash="756488" needed="1">Ferme</STRING>
+		<STRING hash="15948114" needed="1">Camp de bûcherons</STRING>
+		<STRING hash="560225" needed="1">Mine</STRING>
+		<STRING hash="5428677" needed="1">Université</STRING>
+		<STRING hash="2882524" needed="1">Puits de pétrole</STRING>
+		<STRING hash="8028649" needed="1">Plate-forme pétrolière</STRING>
+		<STRING hash="2914764" needed="1">Grenier</STRING>
+		<STRING hash="6179481" needed="1">Scierie</STRING>
+		<STRING hash="2188528" needed="1">Fonderie</STRING>
+		<STRING hash="3001744" needed="1">Raffinerie</STRING>
+		<STRING hash="3868075" needed="1">Caserne</STRING>
+		<STRING hash="1932724" needed="1">Écurie</STRING>
+		<STRING hash="5642409" needed="1">Usine de montage</STRING>
+		<STRING hash="10083382" needed="1">Usine d'armement de siège</STRING>
+		<STRING hash="2802178" needed="1">Usine</STRING>
+		<STRING hash="815783" needed="1">Port</STRING>
+		<STRING hash="4309085" needed="1">Port avancé</STRING>
+		<STRING hash="3296260" needed="1">Chantier naval</STRING>
+		<STRING hash="2939733" needed="1">Bibliothèque</STRING>
+		<STRING hash="1674717" needed="1">Marché</STRING>
+		<STRING hash="1445184" needed="1">Temple</STRING>
+		<STRING hash="1009206" needed="1">Tour</STRING>
+		<STRING hash="568153" needed="1">Donjon</STRING>
+		<STRING hash="3366022" needed="1">Palissade</STRING>
+		<STRING hash="1515894" needed="1">Bunker</STRING>
+		<STRING hash="672063" needed="1">Fort</STRING>
+		<STRING hash="1618681" needed="1">Château</STRING>
+		<STRING hash="3070364" needed="1">Forteresse</STRING>
+		<STRING hash="2703085" needed="1">Redoute</STRING>
+		<STRING hash="2736903" needed="1">Base aérienne</STRING>
+		<STRING hash="7207851" needed="1">Silo de missiles</STRING>
+		<STRING hash="2382931" needed="1">Mirador</STRING>
+		<STRING hash="14303594" needed="1">Poste d'observation</STRING>
+		<STRING hash="10963680" needed="1">Canon de défense aérienne</STRING>
+		<STRING hash="14036329" needed="1">Défense aérienne par radar</STRING>
+		<STRING hash="15017895" needed="1">Missile air/sol</STRING>
+		<STRING hash="3155697" needed="1">Pyramides</STRING>
+		<STRING hash="3202471" needed="1">Colosse</STRING>
+		<STRING hash="14090616" needed="1">Armée en terre cuite</STRING>
+		<STRING hash="4006251" needed="1">Colisée</STRING>
+		<STRING hash="11789295" needed="1">Temple de Tikal</STRING>
+		<STRING hash="12394052" needed="1">Pagode de porcelaine</STRING>
+		<STRING hash="5629591" needed="1">Angkor Vat</STRING>
+		<STRING hash="5275053" needed="1">Versailles</STRING>
+		<STRING hash="4734371" needed="1">Taj Mahal</STRING>
+		<STRING hash="2136242" needed="1">Kremlin</STRING>
+		<STRING hash="16071921" needed="1">Statue de la Liberté</STRING>
+		<STRING hash="7396078" needed="1">Tour Eiffel</STRING>
+		<STRING hash="8960296" needed="1">Collisionneur de particules</STRING>
+		<STRING hash="9900249" needed="1">Programme spatial</STRING>
+		<STRING hash="1740233" needed="1">Sénat</STRING>
+		<STRING hash="11924638" needed="1">Jardins suspendus</STRING>
+		<STRING hash="9898085" needed="1">Cité interdite</STRING>
+		<STRING hash="2942926" needed="1">Forteresse rouge</STRING>
+		<STRING hash="2929874" needed="1">Bastille</STRING>
+		<STRING hash="4174297" needed="1">El Dorado</STRING>
+		<STRING hash="11137768" needed="1">Tour de London</STRING>
+		<STRING hash="969271" needed="1">Maison</STRING>
+		<STRING hash="18671484" needed="1">Fontaine de Cour</STRING>
+		<STRING hash="5004373" needed="1">Phare</STRING>
+		<STRING hash="5412046" needed="1">Appartements</STRING>
+		<STRING hash="11265150" needed="1">Bâtiment à bureau</STRING>
+		<STRING hash="19695529" needed="1">Washington Monument</STRING>
+		<STRING hash="8104532" needed="1">Statue de Lénine</STRING>
+	</BUILDS>
+	<UNITS>
+		<STRING hash="2221484" needed="1">Citoyen</STRING>
+		<STRING hash="2751620" needed="1">Savant</STRING>
+		<STRING hash="2501488" needed="1">Général</STRING>
+		<STRING hash="423174" needed="1">Espion</STRING>
+		<STRING hash="3026652" needed="1">Caravane</STRING>
+		<STRING hash="3634926" needed="1">Marchand</STRING>
+		<STRING hash="8123947" needed="1">Wagon d'approvisionnement</STRING>
+		<STRING hash="2580139" needed="1">Milice</STRING>
+		<STRING hash="4398051" needed="1">Milice avancée</STRING>
+		<STRING hash="3574192" needed="1">Partisan</STRING>
+		<STRING hash="1234467" needed="1">Éclaireur</STRING>
+		<STRING hash="2971245" needed="1">Explorateur</STRING>
+		<STRING hash="3152264" needed="1">Commando</STRING>
+		<STRING hash="11414320" needed="1">Forces spéciales</STRING>
+		<STRING hash="23496102" needed="1">Forces spéciales d'élite</STRING>
+		<STRING hash="2912095" needed="1">Frondeurs</STRING>
+		<STRING hash="6271876" needed="1">Javeliniers</STRING>
+		<STRING hash="15379376" needed="1">Javeliniers d'élite</STRING>
+		<STRING hash="3046598" needed="1">Atlatls</STRING>
+		<STRING hash="10143002" needed="1">Atlatls royaux</STRING>
+		<STRING hash="12984243" needed="1">Atlatls avancés</STRING>
+		<STRING hash="14124675" needed="1">Frondeurs Balamob</STRING>
+		<STRING hash="28279121" needed="1">Frondeurs Balamob royaux</STRING>
+		<STRING hash="27980832" needed="1">Frondeurs Balamob Aigles</STRING>
+		<STRING hash="7858530" needed="1">Guerriers inti avec gourdin</STRING>
+		<STRING hash="8149328" needed="1">Guerriers inti avec casse-tête</STRING>
+		<STRING hash="3556822" needed="1">Umpakati</STRING>
+		<STRING hash="17413041" needed="1">Umpakati de Yangombi</STRING>
+		<STRING hash="597681" needed="1">Impi</STRING>
+		<STRING hash="7117550" needed="1">Lances à feu</STRING>
+		<STRING hash="16497142" needed="1">Lances à feu lourdes</STRING>
+		<STRING hash="8091119" needed="1">Arquebusiers</STRING>
+		<STRING hash="5030159" needed="1">Mousquetaires</STRING>
+		<STRING hash="2732698" needed="1">Fusiliers</STRING>
+		<STRING hash="3448211" needed="1">Infanterie</STRING>
+		<STRING hash="14910540" needed="1">Infanterie d'assaut</STRING>
+		<STRING hash="21046206" needed="1">Infanterie Garde rouge</STRING>
+		<STRING hash="11409132" needed="1">Infanterie de choc</STRING>
+		<STRING hash="12198643" needed="1">Volksgrenadiers</STRING>
+		<STRING hash="13274171" needed="1">Infanterie Jaguar</STRING>
+		<STRING hash="32427586" needed="1">Infanterie d'assaut Jaguar</STRING>
+		<STRING hash="6809974" needed="1">Janissaires</STRING>
+		<STRING hash="16843832" needed="1">Janissaires royaux</STRING>
+		<STRING hash="6459227" needed="1">Highlanders</STRING>
+		<STRING hash="7818082" needed="1">Black Watch</STRING>
+		<STRING hash="15712841" needed="1">Mousquetaires mandchous</STRING>
+		<STRING hash="11637510" needed="1">Fusiliers mandchous</STRING>
+		<STRING hash="13245267" needed="1">Infanterie mandchoue</STRING>
+		<STRING hash="6205127" needed="1">Mitrailleuse</STRING>
+		<STRING hash="15720375" needed="1">Mitrailleuse lourde</STRING>
+		<STRING hash="22252131" needed="1">Mitrailleuse avancée</STRING>
+		<STRING hash="337164" needed="1">MG42</STRING>
+		<STRING hash="7851322" needed="1">Lance-flammes</STRING>
+		<STRING hash="2939856" needed="1">Hoplites</STRING>
+		<STRING hash="2839030" needed="1">Phalange</STRING>
+		<STRING hash="2060855" needed="1">Piquiers</STRING>
+		<STRING hash="8221659" needed="1">Piquiers d'élite</STRING>
+		<STRING hash="3904621" needed="1">Fusiliers</STRING>
+		<STRING hash="11535451" needed="1">Fusil antichar</STRING>
+		<STRING hash="2792777" needed="1">Bazooka</STRING>
+		<STRING hash="15231344" needed="1">Missile antichar</STRING>
+		<STRING hash="10089468" needed="1">Canon sans recul</STRING>
+		<STRING hash="14498849" needed="1">Miss. AC Dragon</STRING>
+		<STRING hash="2215527" needed="1">Légions</STRING>
+		<STRING hash="13400324" needed="1">Légions de César</STRING>
+		<STRING hash="16529548" needed="1">Gardes prétoriennes</STRING>
+		<STRING hash="2749055" needed="1">Scutari</STRING>
+		<STRING hash="10541371" needed="1">Scutari royaux</STRING>
+		<STRING hash="2565159" needed="1">Tercios</STRING>
+		<STRING hash="9826501" needed="1">Tercios royaux</STRING>
+		<STRING hash="2218110" needed="1">Solduri</STRING>
+		<STRING hash="6341588" needed="1">Barbares</STRING>
+		<STRING hash="2664093" needed="1">Vandales</STRING>
+		<STRING hash="8305918" needed="1">Lansquenets</STRING>
+		<STRING hash="16097864" needed="1">Lanciers ashigaru</STRING>
+		<STRING hash="925380" needed="1">Bushi</STRING>
+		<STRING hash="5811238" needed="1">Bushi d'élite</STRING>
+		<STRING hash="2729576" needed="1">Samouraï</STRING>
+		<STRING hash="7334482" needed="1">Samouraï armé</STRING>
+		<STRING hash="1519671" needed="1">Archers</STRING>
+		<STRING hash="2437686" needed="1">Archers avancés</STRING>
+		<STRING hash="6749852" needed="1">Arbalétriers</STRING>
+		<STRING hash="9426064" needed="1">Archers lourds</STRING>
+		<STRING hash="12128397" needed="1">Archers Kush</STRING>
+		<STRING hash="24712871" needed="1">Arch. Kush royaux</STRING>
+		<STRING hash="13971934" needed="1">Archers Apedemak</STRING>
+		<STRING hash="5363679" needed="1">Fantassins à arc long</STRING>
+		<STRING hash="16003280" needed="1">Fant. royaux à arc lg</STRING>
+		<STRING hash="13018015" needed="1">Garde royale</STRING>
+		<STRING hash="2678272" needed="1">Hwa-rang</STRING>
+		<STRING hash="9766582" needed="1">Hwa-rang d'élite</STRING>
+		<STRING hash="10138104" needed="1">Hwa-rang royaux</STRING>
+		<STRING hash="21703388" needed="1">Hwa-rang royaux, élite</STRING>
+		<STRING hash="7633946" needed="1">Archer à cheval</STRING>
+		<STRING hash="17605544" needed="1">Archer à cheval lourd</STRING>
+		<STRING hash="2394210" needed="1">Dragon</STRING>
+		<STRING hash="5553487" needed="1">Carabinier</STRING>
+		<STRING hash="7702055" needed="1">Archer méhariste</STRING>
+		<STRING hash="17790409" needed="1">Archer lourd méhariste</STRING>
+		<STRING hash="7609557" needed="1">Tirailleur méhariste</STRING>
+		<STRING hash="6206627" needed="1">Soldat méhariste</STRING>
+		<STRING hash="2454520" needed="1">Chariot</STRING>
+		<STRING hash="9451088" needed="1">Chariot lourd</STRING>
+		<STRING hash="2937285" needed="1">Mamelouk</STRING>
+		<STRING hash="10638089" needed="1">Mamelouk royal</STRING>
+		<STRING hash="1150372" needed="1">Nomade</STRING>
+		<STRING hash="7707478" needed="1">Nomade de la steppe</STRING>
+		<STRING hash="862803" needed="1">Horde</STRING>
+		<STRING hash="6839153" needed="1">Horde d'or</STRING>
+		<STRING hash="5968353" needed="1">Cheval léger</STRING>
+		<STRING hash="10061941" needed="1">Cavalerie légère</STRING>
+		<STRING hash="21080609" needed="1">Cavalerie légère d'élite</STRING>
+		<STRING hash="1970399" needed="1">Hussard</STRING>
+		<STRING hash="6153218" needed="1">Méhariste léger</STRING>
+		<STRING hash="9578409" needed="1">Méhariste guerrier</STRING>
+		<STRING hash="20573215" needed="1">Méhar. guerrier d'élite</STRING>
+		<STRING hash="6265708" needed="1">Blindé léger</STRING>
+		<STRING hash="16327071" needed="1">Blindé éclaireur</STRING>
+		<STRING hash="13171980" needed="1">Cavalerie blindée</STRING>
+		<STRING hash="10673820" needed="1">Véhicule antichar</STRING>
+		<STRING hash="6111439" needed="1">Soldats antichars</STRING>
+		<STRING hash="10023222" needed="1">Lancier ruthène</STRING>
+		<STRING hash="2960039" needed="1">Cosaque</STRING>
+		<STRING hash="7454192" needed="1">Cosaque du Don</STRING>
+		<STRING hash="6673410" needed="1">Cataphracte</STRING>
+		<STRING hash="1501480" needed="1">Chevalier</STRING>
+		<STRING hash="7437672" needed="1">Chevalier lourd</STRING>
+		<STRING hash="5367551" needed="1">Cuirassier</STRING>
+		<STRING hash="4210523" needed="1">Compagnon</STRING>
+		<STRING hash="12568111" needed="1">Compagnon royal</STRING>
+		<STRING hash="5879341" needed="1">Estradiot</STRING>
+		<STRING hash="15547751" needed="1">Estradiot royal</STRING>
+		<STRING hash="4090116" needed="1">Paladin</STRING>
+		<STRING hash="12238222" needed="1">Paladin lourd</STRING>
+		<STRING hash="11767956" needed="1">Grenadier monté</STRING>
+		<STRING hash="24262978" needed="1">Grenadier monté de la garde</STRING>
+		<STRING hash="5341897" needed="1">Char léger</STRING>
+		<STRING hash="745334" needed="1">Char</STRING>
+		<STRING hash="14352003" needed="1">Char de combat principal</STRING>
+		<STRING hash="5324692" needed="1">Char Tigre</STRING>
+		<STRING hash="8175683" needed="1">Char Léopard</STRING>
+		<STRING hash="3395554" needed="1">Char T80</STRING>
+		<STRING hash="3504308" needed="1">Catapulte</STRING>
+		<STRING hash="4578313" needed="1">Trébuchet</STRING>
+		<STRING hash="2715057" needed="1">Bombarde</STRING>
+		<STRING hash="1686578" needed="1">Canon</STRING>
+		<STRING hash="4044681" needed="1">Artillerie</STRING>
+		<STRING hash="3111150" needed="1">Obusier</STRING>
+		<STRING hash="13748366" needed="1">Artillerie : roquettes</STRING>
+		<STRING hash="1960398" needed="1">Mortier</STRING>
+		<STRING hash="8133644" needed="1">Mortier de siège</STRING>
+		<STRING hash="15499797" needed="1">Bombarde turque</STRING>
+		<STRING hash="13031479" needed="1">Canon turc</STRING>
+		<STRING hash="13144786" needed="1">Roquette Katyusha</STRING>
+		<STRING hash="8864040" needed="1">Flèche enflammée</STRING>
+		<STRING hash="19698416" needed="1">Flèche enflammée lrde</STRING>
+		<STRING hash="16156158" needed="1">Canon D.C.A.</STRING>
+		<STRING hash="26524171" needed="1">Batterie de D.C.A.</STRING>
+		<STRING hash="24835168" needed="1">Missile anti-aérien</STRING>
+		<STRING hash="2398355" needed="1">Biplan</STRING>
+		<STRING hash="2132227" needed="1">Chasseur</STRING>
+		<STRING hash="5994736" needed="1">Chasseur à réaction</STRING>
+		<STRING hash="13153657" needed="1">Chasseur avancé</STRING>
+		<STRING hash="7313136" needed="1">Chasseur Hawk</STRING>
+		<STRING hash="8335340" needed="1">Chasseur Eagle</STRING>
+		<STRING hash="1787274" needed="1">Bombardier</STRING>
+		<STRING hash="14414589" needed="1">Bombardier stratégique</STRING>
+		<STRING hash="10788607" needed="1">Bombardier furtif</STRING>
+		<STRING hash="14502340" needed="1">Bomb. Lancaster</STRING>
+		<STRING hash="10487415" needed="1">Chasseur-bombardier</STRING>
+		<STRING hash="17403956" needed="1">Chasseur-bombardier à réaction</STRING>
+		<STRING hash="5425090" needed="1">Hélicoptère</STRING>
+		<STRING hash="22818152" needed="1">Hélicoptère de transport</STRING>
+		<STRING hash="4278905" needed="1">Fusée V2</STRING>
+		<STRING hash="9875698" needed="1">Missile de croisière</STRING>
+		<STRING hash="12012826" needed="1">Missile nucléaire</STRING>
+		<STRING hash="6979733" needed="1">MBI nucléaire</STRING>
+		<STRING hash="3749364" needed="1">Pêcheurs</STRING>
+		<STRING hash="10196653" needed="1">Flotte marchande</STRING>
+		<STRING hash="24371934" needed="1">Flotte marchande moderne</STRING>
+		<STRING hash="11981198" needed="1">Barge de transport</STRING>
+		<STRING hash="15736732" needed="1">Galion de transport</STRING>
+		<STRING hash="19043523" needed="1">Ferry de transport</STRING>
+		<STRING hash="1570178" needed="1">Dromon</STRING>
+		<STRING hash="2557314" needed="1">Caravelle</STRING>
+		<STRING hash="1007218" needed="1">Sloupe</STRING>
+		<STRING hash="4093348" needed="1">Destroyer</STRING>
+		<STRING hash="2223053" needed="1">Croiseur</STRING>
+		<STRING hash="11534641" needed="1">Croiseur  lance-missile</STRING>
+		<STRING hash="4250328" needed="1">Barque d'incendie</STRING>
+		<STRING hash="12110344" needed="1">Barque d'incendie lourde</STRING>
+		<STRING hash="2833092" needed="1">Navire d'incendie</STRING>
+		<STRING hash="10129818" needed="1">Navire d'incendie lourd</STRING>
+		<STRING hash="4315997" needed="1">Sous-marin</STRING>
+		<STRING hash="15367664" needed="1">Sous-marin d'assaut</STRING>
+		<STRING hash="2070876" needed="1">Trirème</STRING>
+		<STRING hash="1714725" needed="1">Galère</STRING>
+		<STRING hash="3072219" needed="1">Caraque</STRING>
+		<STRING hash="2423170" needed="1">Frégate</STRING>
+		<STRING hash="5606523" needed="1">Canonnière</STRING>
+		<STRING hash="6438890" needed="1">Vaisseau bombardier</STRING>
+		<STRING hash="5692558" needed="1">Ketch bombardier</STRING>
+		<STRING hash="6451385" needed="1">Dreadnought</STRING>
+		<STRING hash="5072733" needed="1">Cuirassé</STRING>
+		<STRING hash="20101660" needed="1">Cuirassé avancé</STRING>
+		<STRING hash="14244592" needed="1">Porte-avions</STRING>
+		<STRING hash="3462612" needed="1">Oiseau sauvage</STRING>
+		<STRING hash="4754137" needed="1">Oiseau de basse-cour</STRING>
+		<STRING hash="3519784" needed="1">Mouette</STRING>
+		<STRING hash="2879048" needed="1">Cochon de ferme</STRING>
+		<STRING hash="7757665" needed="1">Poulet de ferme</STRING>
+		<STRING hash="4834015" needed="1">Groupe : cheval</STRING>
+		<STRING hash="4679109" needed="1">Groupe : mouton</STRING>
+		<STRING hash="4802943" needed="1">Groupe : bison</STRING>
+		<STRING hash="4049688" needed="1">Groupe : ours</STRING>
+		<STRING hash="3575160" needed="1">Groupe : poisson</STRING>
+		<STRING hash="6586501" needed="1">Groupe : baleines</STRING>
+		<STRING hash="9185103" needed="1">Groupe : paon</STRING>
+		<STRING hash="16545078" needed="1">Hélicoptère d'assaut</STRING>
+		<STRING hash="731698" needed="1">Barque</STRING>
+		<STRING hash="2968518" needed="1">Corvette</STRING>
+		<STRING hash="3819158" needed="1">Boadicée</STRING>
+		<STRING hash="4884264" needed="1">Takohs</STRING>
+		<STRING hash="2115754" needed="1">Akweks</STRING>
+		<STRING hash="1621540" needed="1">Okwari</STRING>
+		<STRING hash="2313787" needed="1">Marines</STRING>
+		<STRING hash="11205266" needed="1">Fusiliers de la Marine</STRING>
+		<STRING hash="12813023" needed="1">Infanterie Marine</STRING>
+		<STRING hash="12567134" needed="1">Fusiliers Marins d'assaut</STRING>
+		<STRING hash="4499025" needed="1">Immortels</STRING>
+		<STRING hash="2775650" needed="1">Anusiya</STRING>
+		<STRING hash="4513220" needed="1">Athanatoi</STRING>
+		<STRING hash="11798069" needed="1">Archers Immortels</STRING>
+		<STRING hash="12756454" needed="1">Anusiya Archers</STRING>
+		<STRING hash="16185980" needed="1">Athanatoi Archers</STRING>
+		<STRING hash="7561726" needed="1">Sunka Wakan</STRING>
+		<STRING hash="19075282" needed="1">Cavalier de Plume d'Aigle</STRING>
+		<STRING hash="7303434" needed="1">Cheval Mousquet</STRING>
+		<STRING hash="22928087" needed="1">Carabiniers Montés</STRING>
+		<STRING hash="8152989" needed="1">Éléphant de Guerre</STRING>
+		<STRING hash="1783401" needed="1">Mahout</STRING>
+		<STRING hash="5595655" needed="1">Gun Mahout</STRING>
+		<STRING hash="12418082" needed="1">Couleuvrine Mahout</STRING>
+		<STRING hash="4076737" needed="1">Alexandre</STRING>
+		<STRING hash="3017560" needed="1">Napoléon</STRING>
+		<STRING hash="3000023" needed="1">Parmenio</STRING>
+		<STRING hash="4299955" needed="1">Antipater</STRING>
+		<STRING hash="2324064" needed="1">Ptolemy</STRING>
+		<STRING hash="1768727" needed="1">Darius</STRING>
+		<STRING hash="1546345" needed="1">Memnon</STRING>
+		<STRING hash="5253546" needed="1">Spitamenes</STRING>
+		<STRING hash="23457065" needed="1">Chandragupta Maurya</STRING>
+		<STRING hash="1086684" needed="1">Porus</STRING>
+		<STRING hash="10420802" needed="1">Caravane Armée</STRING>
+		<STRING hash="11429998" needed="1">Marchand Armé</STRING>
+		<STRING hash="18319383" needed="1">Chariot de Ravitaillement Armé</STRING>
+		<STRING hash="552662" needed="1">Brick</STRING>
+		<STRING hash="1115697" needed="1">Fluyt</STRING>
+		<STRING hash="2167087" needed="1">Clipper</STRING>
+		<STRING hash="5046858" needed="1">Wellington</STRING>
+		<STRING hash="20545258" needed="1">Fusiliers Marins Continentaux</STRING>
+		<STRING hash="16731118" needed="1">Arquebusier Immortel</STRING>
+		<STRING hash="3718008" needed="1">Navire de siège</STRING>
+		<STRING hash="13572651" needed="1">Archduke Charles</STRING>
+		<STRING hash="2760720" needed="1">Djezzar</STRING>
+		<STRING hash="10697315" needed="1">Conseiller Fouché</STRING>
+		<STRING hash="32873769" needed="1">Commander Schwarzenberg</STRING>
+		<STRING hash="12471697" needed="1">Général Blucher</STRING>
+		<STRING hash="12663209" needed="1">Général Kutosov</STRING>
+		<STRING hash="12225527" needed="1">Commandant Paoli</STRING>
+		<STRING hash="8207598" needed="1">Conquistador</STRING>
+		<STRING hash="18428844" needed="1">Conquistador d'Élite</STRING>
+		<STRING hash="6980785" needed="1">Arquebusier Immortel</STRING>
+		<STRING hash="3101971" needed="1">Lanciers</STRING>
+		<STRING hash="12494856" needed="1">Mohawk Lanciers</STRING>
+		<STRING hash="25571948" needed="1">Lanciers Lourds Mohawk</STRING>
+		<STRING hash="25200830" needed="1">Lanciers d'Élite Mohawk</STRING>
+		<STRING hash="12157126" needed="1">Navire de la Ligne</STRING>
+		<STRING hash="2264008" needed="1">Géants</STRING>
+		<STRING hash="5909556" needed="1">Jeep de patrouille</STRING>
+		<STRING hash="15132084" needed="1">Combattants de Guérilla</STRING>
+		<STRING hash="4222311" needed="1">Mi-24 Hind</STRING>
+		<STRING hash="4337422" needed="1">Vestes rouges</STRING>
+		<STRING hash="384593" needed="1">SAS</STRING>
+		<STRING hash="5987504" needed="1">Jet Harrier</STRING>
+		<STRING hash="6756338" needed="1">Bateau de patrouille</STRING>
+		<STRING hash="1460525" needed="1">Humvee</STRING>
+		<STRING hash="6781286" needed="1">Garde Royale</STRING>
+		<STRING hash="16323899" needed="1">Grec Mercenaires</STRING>
+		<STRING hash="2279228" needed="1">Galion</STRING>
+		<STRING hash="3596236" needed="1">Ironclad</STRING>
+		<STRING hash="20863828" needed="1">Missile nucléaire sous-marin</STRING>
+		<STRING hash="8984905" needed="1">Bateau Catapulte</STRING>
+		<STRING hash="6802343" needed="1">Trappeur</STRING>
+		<STRING hash="8110594" needed="1">Bandeirantes</STRING>
+		<STRING hash="18223964" needed="1">Bandeirantes d'Élite</STRING>
+		<STRING hash="5044549" needed="1">Le Despote</STRING>
+		<STRING hash="6886735" needed="1">Le Sénateur</STRING>
+		<STRING hash="7345279" needed="1">Le Monarque</STRING>
+		<STRING hash="8611244" needed="1">Le Président</STRING>
+		<STRING hash="6173159" needed="1">Le Citoyen</STRING>
+		<STRING hash="1922260" needed="1">Le PDG</STRING>
+		<STRING hash="14761279" needed="1">Archer Barbare</STRING>
+		<STRING hash="25490673" needed="1">Piquier Barbare</STRING>
+		<STRING hash="18086489" needed="1">Phalanges Barbares</STRING>
+		<STRING hash="12870995" needed="1">Conseiller Fouché</STRING>
+		<STRING hash="16775293" needed="1">Archers Barbares</STRING>
+		<STRING hash="10825523" needed="1">Gardes Impériaux</STRING>
+		<STRING hash="10853451" needed="0">Darius Char</STRING>
+		<STRING hash="6809782" needed="1">Char de Guerre</STRING>
+		<STRING hash="1687475" needed="1">Takohs</STRING>
+		<STRING hash="1543137" needed="1">Akweks</STRING>
+		<STRING hash="1816090" needed="1">Okwari</STRING>
+		<STRING hash="6337910" needed="1">Le Camarade</STRING>
+		<STRING hash="16620393" needed="1">Char de combat</STRING><STRING hash="15124812" needed="1">Char de combat</STRING><STRING hash="15151853" needed="1">Char de combat</STRING><STRING hash="15180628" needed="1">Char de combat</STRING><STRING hash="15205119" needed="1">Char de combat</STRING><STRING hash="15231038" needed="1">Char de combat</STRING><STRING hash="15280621" needed="1">Char de combat</STRING></UNITS>
+	<ITEMS>
+		<STRING hash="3776560" needed="1">Cadeaux</STRING>
+	</ITEMS>
+	<SPELLS>
+		<STRING hash="1152079" needed="1">Corruption</STRING>
+		<STRING hash="14621965" needed="1">Ressource par chapardage</STRING>
+		<STRING hash="20104467" needed="1">Contre-espionnage</STRING>
+		<STRING hash="5394599" needed="1">Annexer</STRING>
+		<STRING hash="1583434" needed="1">Ralliement !</STRING>
+		<STRING hash="9664256" needed="1">Créer des leurres</STRING>
+		<STRING hash="1757765" needed="1">Embuscade</STRING>
+		<STRING hash="8696396" needed="1">Marche forcée</STRING>
+		<STRING hash="3342997" needed="1">Retrancher</STRING>
+		<STRING hash="13981346" needed="1">Réapprovisionner les stocks</STRING>
+		<STRING hash="2895784" needed="1">Informateur</STRING>
+		<STRING hash="3490332" needed="1">Sabotage</STRING>
+		<STRING hash="1529192" needed="1">Tireur embusqué</STRING>
+		<STRING hash="5373519" needed="1">Chemin normal</STRING>
+		<STRING hash="4842857" needed="1">Brouillage radar</STRING>
+		<STRING hash="3362543" needed="1">Parachutage</STRING>
+		<STRING hash="15084354" needed="1">Faire des recherches</STRING>
+		<STRING hash="772144" needed="1">Raser</STRING>
+		<STRING hash="15272294" needed="1">Déplacer la capitale ici</STRING>
+		<STRING hash="4301527" needed="1">Verrouiller portail</STRING>
+		<STRING hash="6744513" needed="1">Déverrouiller portail</STRING>
+		<STRING hash="4376064" needed="1">Transporter</STRING>
+		<STRING hash="957551" needed="1">Rassembler</STRING>
+		<STRING hash="1652836" needed="1">Déployer</STRING>
+		<STRING hash="3291885" needed="1">Civil</STRING>
+		<STRING hash="2217284" needed="1">Armer</STRING>
+		<STRING hash="11354781" needed="1">Construire appareil aérien</STRING>
+		<STRING hash="956773" needed="1">Morphing</STRING>
+		<STRING hash="2330416" needed="1">Améliorer</STRING>
+		<STRING hash="2688591" needed="1">Disperser</STRING>
+		<STRING hash="7293826" needed="1">Déclarer la guerre</STRING>
+		<STRING hash="13168313" needed="1">Annuler l'alliance</STRING>
+		<STRING hash="3885310" needed="1">Allez à distance</STRING>
+		<STRING hash="2613214" needed="1">Allez en corps-à-corps</STRING>
+	</SPELLS>
+</ROOT>

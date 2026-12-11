@@ -1,0 +1,546 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!--
+    Microsoft ResX Schema
+
+    Version 2.0
+
+    The primary goals of this format is to allow a simple XML format
+    that is mostly human readable. The generation and parsing of the
+    various data types are done through the TypeConverter classes
+    associated with the data types.
+
+    Example:
+
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+
+    There are any number of "resheader" rows that contain simple
+    name/value pairs.
+
+    Each data row contains a name, and value. The row also contains a
+    type or mimetype. Type corresponds to a .NET class that support
+    text/value conversion through the TypeConverter architecture.
+    Classes that don't support this are serialized and stored with the
+    mimetype set.
+
+    The mimetype is used for serialized objects, and tells the
+    ResXResourceReader how to depersist the object. This is currently not
+    extensible. For a given mimetype the value must be set accordingly:
+
+    Note - application/x-microsoft.net.object.binary.base64 is the format
+    that the ResXResourceWriter will generate, however the reader can
+    read any of the formats listed below.
+
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with
+            : System.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Other" xml:space="preserve">
+    <value>Autres…</value>
+  </data>
+  <data name="OtherTab" xml:space="preserve">
+    <value>Autres…</value>
+  </data>
+  <data name="HostedGameIcon" xml:space="preserve">
+    <value>Ajouter l’icône CBP à mes parties</value>
+  </data>
+  <data name="CheckDesync" xml:space="preserve">
+    <value>Vérifier la désynchro. navale</value>
+  </data>
+  <data name="CheckingUpdates" xml:space="preserve">
+    <value>Recherche de mises à jour…</value>
+  </data>
+  <data name="OptionalChanges" xml:space="preserve">
+    <value>Configurer les modifications facultatives</value>
+  </data>
+  <data name="DefaultCbp" xml:space="preserve">
+    <value>Activer CBP par défaut</value>
+  </data>
+  <data name="DeleteOldVersions" xml:space="preserve">
+    <value>Supprimer les anciennes versions de CBP après la mise à jour</value>
+  </data>
+  <data name="DetectDesync" xml:space="preserve">
+    <value>Détecter les risques de désynchronisation des barques et trirèmes au démarrage</value>
+  </data>
+  <data name="FancyLogViewer" xml:space="preserve">
+    <value>Activer la visionneuse de journaux détaillée</value>
+  </data>
+  <data name="WorkshopVersions" xml:space="preserve">
+    <value>Obtenir ces versions sur le Workshop Steam</value>
+  </data>
+  <data name="Install" xml:space="preserve">
+    <value>Installer</value>
+  </data>
+  <data name="KeepImage" xml:space="preserve">
+    <value>Conserver l’image actuelle</value>
+  </data>
+  <data name="KeepChoices" xml:space="preserve">
+    <value>Conserver ces choix à chaque mise à jour</value>
+  </data>
+  <data name="Load" xml:space="preserve">
+    <value>Activer</value>
+  </data>
+  <data name="Log" xml:space="preserve">
+    <value>Journal</value>
+  </data>
+  <data name="ModManager" xml:space="preserve">
+    <value>Gestion des mods</value>
+  </data>
+  <data name="OtherPath" xml:space="preserve">
+    <value>Changer le dossier de Rise of Nations</value>
+  </data>
+  <data name="PatchNotes" xml:space="preserve">
+    <value>Notes de mise à jour</value>
+  </data>
+  <data name="Plugins" xml:space="preserve">
+    <value>Extensions</value>
+  </data>
+  <data name="ResetSettings" xml:space="preserve">
+    <value>RÉINITIALISER LES PARAMÈTRES</value>
+  </data>
+  <data name="RestoreImage" xml:space="preserve">
+    <value>Rétablir l’image d’origine</value>
+  </data>
+  <data name="RonDiscord" xml:space="preserve">
+    <value>Discord de RoN</value>
+  </data>
+  <data name="ChangeSkin" xml:space="preserve">
+    <value>Changer d’habillage</value>
+  </data>
+  <data name="Update" xml:space="preserve">
+    <value>Mettre à jour</value>
+  </data>
+  <data name="UpdateQuestion" xml:space="preserve">
+    <value>Mettre à jour ?</value>
+  </data>
+  <data name="UsePrerelease" xml:space="preserve">
+    <value>Utiliser la préversion de CBP</value>
+  </data>
+  <data name="DefaultLauncher" xml:space="preserve">
+    <value>Utiliser le lanceur d’origine de Rise of Nations</value>
+  </data>
+  <data name="PrimaryData" xml:space="preserve">
+    <value>Utiliser les fichiers de données principaux</value>
+  </data>
+  <data name="ReplacementImage" xml:space="preserve">
+    <value>Utiliser l’image de remplacement</value>
+  </data>
+  <data name="SecondaryData" xml:space="preserve">
+    <value>Utiliser les fichiers de données secondaires</value>
+  </data>
+  <data name="WorkshopPage" xml:space="preserve">
+    <value>Page du Workshop</value>
+  </data>
+  <data name="Authors" xml:space="preserve">
+    <value>Auteurs</value>
+  </data>
+  <data name="CbpOptions" xml:space="preserve">
+    <value>Options de CBP</value>
+  </data>
+  <data name="CurrentImage" xml:space="preserve">
+    <value>Image actuelle (CBP) :</value>
+  </data>
+  <data name="DefaultImage" xml:space="preserve">
+    <value>Image d’origine (CBP) :</value>
+  </data>
+  <data name="WorkshopVersionsLink" xml:space="preserve">
+    <value>Obtenir ces versions sur le Workshop Steam</value>
+  </data>
+  <data name="LauncherOptions" xml:space="preserve">
+    <value>Options du lanceur</value>
+  </data>
+  <data name="MaxLogs" xml:space="preserve">
+    <value>Nombre max. de journaux :</value>
+  </data>
+  <data name="On" xml:space="preserve">
+    <value>Actif</value>
+  </data>
+  <data name="OpenSteam" xml:space="preserve">
+    <value>Ouvrir dans Steam</value>
+  </data>
+  <data name="OpenBrowser" xml:space="preserve">
+    <value>Ouvrir dans le navigateur</value>
+  </data>
+  <data name="PluginName" xml:space="preserve">
+    <value>Nom de l’extension</value>
+  </data>
+  <data name="Prerelease1" xml:space="preserve">
+    <value>Préversion 1 (PR1)</value>
+  </data>
+  <data name="Prerelease2" xml:space="preserve">
+    <value>Préversion 2 (PR2)</value>
+  </data>
+  <data name="Prerelease3" xml:space="preserve">
+    <value>Préversion 3 (PR3)</value>
+  </data>
+  <data name="Prerelease4" xml:space="preserve">
+    <value>Préversion 4 (PR4)</value>
+  </data>
+  <data name="ChangePreview" xml:space="preserve">
+    <value>Aperçu de la modification</value>
+  </data>
+  <data name="ReplacementImageLabel" xml:space="preserve">
+    <value>Image de remplacement (CBP uniquement) :</value>
+  </data>
+  <data name="DeprecatedPlugins" xml:space="preserve">
+    <value>Le système d’extensions actuel est obsolète.</value>
+  </data>
+  <data name="LogsWorkInProgress" xml:space="preserve">
+    <value>L’affichage des journaux est en cours de développement.</value>
+  </data>
+  <data name="WhenLoaded" xml:space="preserve">
+    <value>Lorsque CBP est activé…</value>
+  </data>
+  <data name="OptionalChangesTitle" xml:space="preserve">
+    <value>Modifications facultatives de CBP</value>
+  </data>
+  <data name="GitHubTooltip" xml:space="preserve">
+    <value>Ouvrir la page GitHub de CBP Launcher dans le navigateur.</value>
+  </data>
+  <data name="WorkshopTooltip" xml:space="preserve">
+    <value>Ouvrir la page du Workshop de CBP dans le navigateur.</value>
+  </data>
+  <data name="DiscordTooltip" xml:space="preserve">
+    <value>Ouvrir l’invitation au serveur Discord de Rise of Nations.</value>
+  </data>
+  <data name="IconTooltip" xml:space="preserve">
+    <value>L’icône disparaît lorsque vous désactivez CBP.</value>
+  </data>
+  <data name="SecondaryTooltip" xml:space="preserve">
+    <value>Ces fichiers contiennent des modifications visuelles et des infobulles mises à jour. Leur absence peut causer des anomalies d’affichage. Les règles du jeu et la synchronisation multijoueur sont indépendantes de ces fichiers.</value>
+  </data>
+  <data name="PrimaryTooltip" xml:space="preserve">
+    <value>Ces fichiers sont indispensables à CBP.</value>
+  </data>
+  <data name="PluginTooltip" xml:space="preserve">
+    <value>Indique si l’extension ou le mod est compatible avec CBP. En cas d’incompatibilité, désactivez CBP avant de l’utiliser.</value>
+  </data>
+  <data name="JunePatch" xml:space="preserve">
+    <value>APPLIQUER LE CORRECTIF
+DE JUIN</value>
+  </data>
+  <data name="JunePatchCompact" xml:space="preserve">
+    <value>APPLIQUER
+LE CORRECTIF
+DE JUIN</value>
+  </data>
+  <data name="Initializing" xml:space="preserve">
+    <value>Initialisation…</value>
+  </data>
+  <data name="LaunchGame" xml:space="preserve">
+    <value>Lancer le jeu</value>
+  </data>
+  <data name="LaunchGameAlternate" xml:space="preserve">
+    <value>Lancer le jeu</value>
+  </data>
+  <data name="CbpEnabled" xml:space="preserve">
+    <value>Prêt : CBP activé</value>
+  </data>
+  <data name="CbpDisabled" xml:space="preserve">
+    <value>Prêt : CBP désactivé</value>
+  </data>
+  <data name="PrereleaseEnabled" xml:space="preserve">
+    <value>Prêt : préversion de CBP activée</value>
+  </data>
+  <data name="OldCbpEnabled" xml:space="preserve">
+    <value>Prêt : ancienne version de CBP activée</value>
+  </data>
+  <data name="LoadError" xml:space="preserve">
+    <value>Impossible d’activer CBP</value>
+  </data>
+  <data name="UnloadError" xml:space="preserve">
+    <value>Impossible de désactiver CBP</value>
+  </data>
+  <data name="RetryUnload" xml:space="preserve">
+    <value>Réessayer de désactiver ?</value>
+  </data>
+  <data name="RetryUpdate" xml:space="preserve">
+    <value>Réessayer la mise à jour ?</value>
+  </data>
+  <data name="UpdateError" xml:space="preserve">
+    <value>Échec de la mise à jour</value>
+  </data>
+  <data name="InstallingLocal" xml:space="preserve">
+    <value>Installation de CBP à partir des fichiers locaux…</value>
+  </data>
+  <data name="UpdatingLocal" xml:space="preserve">
+    <value>Mise à jour à partir des fichiers locaux…</value>
+  </data>
+  <data name="ConnectionCbp" xml:space="preserve">
+    <value>Problème de connexion (CBP activé)</value>
+  </data>
+  <data name="ConnectionEe" xml:space="preserve">
+    <value>Problème de connexion (CBP désactivé)</value>
+  </data>
+  <data name="InstallationProblem" xml:space="preserve">
+    <value>Erreur d’installation possible</value>
+  </data>
+  <data name="SimpleLog" xml:space="preserve">
+    <value>Journal simple</value>
+  </data>
+  <data name="CheckTitle" xml:space="preserve">
+    <value>Vérification du titre…</value>
+  </data>
+  <data name="ConfirmResetPrompt" xml:space="preserve">
+    <value>Voulez-vous vraiment réinitialiser tous les paramètres ?</value>
+  </data>
+  <data name="ConfirmResetTitle" xml:space="preserve">
+    <value>Confirmer la réinitialisation</value>
+  </data>
+  <data name="NoAction" xml:space="preserve">
+    <value>Aucune modification effectuée.</value>
+  </data>
+  <data name="NoActionShort" xml:space="preserve">
+    <value>Aucune modification effectuée.</value>
+  </data>
+  <data name="PathNotDetected" xml:space="preserve">
+    <value>Installation de Rise of Nations introuvable</value>
+  </data>
+  <data name="InvalidPath" xml:space="preserve">
+    <value>Chemin d’accès non valide</value>
+  </data>
+  <data name="OptionalHelicopter" xml:space="preserve">
+    <value>Hélicoptère d’attaque asiatique (texture)</value>
+  </data>
+  <data name="OptionalEmotes" xml:space="preserve">
+    <value>Émoticônes modernisées (texture)</value>
+  </data>
+  <data name="OptionalRadar" xml:space="preserve">
+    <value>Réduire l’intensité visuelle du brouillage radar (texture)</value>
+  </data>
+  <data name="OptionalSpy" xml:space="preserve">
+    <value>Espion asiatique moderne (modèle et texture)</value>
+  </data>
+  <data name="OptionalDone" xml:space="preserve">
+    <value>Modifications facultatives configurées !</value>
+  </data>
+  <data name="CbpActiveInMainMenu" xml:space="preserve">
+    <value>Correctif communautaire d’équilibrage Alpha 11 (CBPa11) actif.</value>
+  </data>
+  <data name="CbpActiveInLobby" xml:space="preserve">
+    <value>CBP Alpha 11 (a11) actif.</value>
+  </data>
+  <data name="AnnouncementsUnavailable" xml:space="preserve">
+    <value>Impossible de charger les annonces.</value>
+  </data>
+  <data name="OldAnnouncementsUnavailable" xml:space="preserve">
+    <value>Impossible de charger les anciennes annonces.</value>
+  </data>
+  <data name="PatchNotesDetails" xml:space="preserve">
+    <value>Les notes de mise à jour complètes expliquent ces modifications en détail.</value>
+  </data>
+  <data name="PatchNotesDetailsPrefix" xml:space="preserve">
+    <value>Pour en savoir plus, consultez les </value>
+  </data>
+  <data name="PatchNotesFull" xml:space="preserve">
+    <value>notes de mise à jour complètes</value>
+  </data>
+  <data name="PatchNotesUnavailable" xml:space="preserve">
+    <value>Impossible de charger les notes de mise à jour. Vérifiez que CBP est activé.</value>
+  </data>
+  <data name="ErrorAssigningPaths" xml:space="preserve">
+    <value>Impossible de déterminer les chemins d’accès (chemin 2) :</value>
+  </data>
+  <data name="EnableDetailedLog" xml:space="preserve">
+    <value>Visionneuse détaillée activée. Redémarrez CBP Launcher si le changement ne s’applique pas.</value>
+  </data>
+  <data name="DisableDetailedLog" xml:space="preserve">
+    <value>Visionneuse détaillée désactivée. Redémarrez CBP Launcher si le changement ne s’applique pas.</value>
+  </data>
+  <data name="GameDirectoryUnknown" xml:space="preserve">
+    <value>Le dossier de Rise of Nations est introuvable. Le lanceur va se fermer.</value>
+  </data>
+  <data name="ErrChangeData" xml:space="preserve">
+    <value>Impossible de modifier les fichiers de données : </value>
+  </data>
+  <data name="ErrLoadData" xml:space="preserve">
+    <value>Impossible d’activer les fichiers : </value>
+  </data>
+  <data name="ErrLoadCampaign" xml:space="preserve">
+    <value>Impossible d’activer les fichiers de campagne : </value>
+  </data>
+  <data name="ErrUnloadCampaign" xml:space="preserve">
+    <value>Impossible de désactiver les fichiers de campagne (erreur non bloquante) : </value>
+  </data>
+  <data name="ErrCheckCampaign" xml:space="preserve">
+    <value>Impossible de vérifier l’état des fichiers de campagne (erreur non bloquante) : </value>
+  </data>
+  <data name="ErrCheckCampaignVersion" xml:space="preserve">
+    <value>Impossible de vérifier la version des fichiers de campagne corrigés (erreur non bloquante) : </value>
+  </data>
+  <data name="ErrLoadArt" xml:space="preserve">
+    <value>Impossible de charger les fichiers graphiques : </value>
+  </data>
+  <data name="ErrUnloadOldCbp" xml:space="preserve">
+    <value>Impossible de désactiver automatiquement les anciens fichiers de CBP. L’opération est interrompue. </value>
+  </data>
+  <data name="ErrBackUpData" xml:space="preserve">
+    <value>Impossible de sauvegarder les fichiers de données. </value>
+  </data>
+  <data name="ErrBackUpOther" xml:space="preserve">
+    <value>Impossible de sauvegarder les fichiers annexes : </value>
+  </data>
+  <data name="SetupUpdateFailed" xml:space="preserve">
+    <value>L’installateur CBP n’a pas été mis à jour. Vous pouvez ignorer ce message s’il apparaît rarement.</value>
+  </data>
+  <data name="ErrAddGameIcon" xml:space="preserve">
+    <value>Impossible d’ajouter l’icône CBP au nom de la partie : </value>
+  </data>
+  <data name="ErrRemoveGameIcon" xml:space="preserve">
+    <value>Impossible de retirer l’icône CBP du nom de la partie : </value>
+  </data>
+  <data name="ErrUpdateTooltips" xml:space="preserve">
+    <value>Impossible de mettre à jour les infobulles du menu : </value>
+  </data>
+  <data name="SetupStillRunning" xml:space="preserve">
+    <value>L’installateur CBP semble toujours ouvert. L’option peut s’afficher de façon incorrecte jusqu’au redémarrage du lanceur.</value>
+  </data>
+  <data name="ErrRestoreLauncher" xml:space="preserve">
+    <value>Impossible de restaurer le lanceur d’origine : </value>
+  </data>
+  <data name="ErrReplaceLauncher" xml:space="preserve">
+    <value>Impossible de remplacer le lanceur d’origine : </value>
+  </data>
+  <data name="ExistingArchiveTitle" xml:space="preserve">
+    <value>Archive déjà présente</value>
+  </data>
+  <data name="ExistingArchivePrompt" xml:space="preserve">
+    <value>Une archive porte déjà le nom de la version actuelle. Voulez-vous créer une autre archive en ajoutant (2) à son nom ? Si vous refusez, la version actuelle sera conservée sans créer d’archive.</value>
+  </data>
+  <data name="ErrGenerateLists" xml:space="preserve">
+    <value>Impossible de générer les listes de fichiers : </value>
+  </data>
+  <data name="SetupCouldNotUpdate" xml:space="preserve">
+    <value>Impossible de mettre à jour l’installateur CBP. Vous pouvez ignorer ce message s’il apparaît rarement.</value>
+  </data>
+  <data name="ErrUnloadFiles" xml:space="preserve">
+    <value>Impossible de désactiver les fichiers : {0}</value>
+  </data>
+  <data name="ErrDirectLoad" xml:space="preserve">
+    <value>Impossible de générer les listes ou d’activer les fichiers : {0}</value>
+  </data>
+  <data name="ErrLoadCbp" xml:space="preserve">
+    <value>Impossible d’activer CBP : {0}</value>
+  </data>
+  <data name="ErrInstallWorkshop" xml:space="preserve">
+    <value>Impossible d’installer CBP à partir des fichiers du Workshop : {0}</value>
+  </data>
+  <data name="ErrDirectUnload" xml:space="preserve">
+    <value>Impossible de désactiver les fichiers : {0}</value>
+  </data>
+  <data name="SetupWillCloseLauncher" xml:space="preserve">
+    <value>L’installateur CBP (patriots.exe) semble toujours ouvert. Le lanceur va se fermer.</value>
+  </data>
+  <data name="ErrUnloadMod" xml:space="preserve">
+    <value>Impossible de désactiver le mod : {0}</value>
+  </data>
+  <data name="ErrUnloadWorkshop" xml:space="preserve">
+    <value>Impossible de désactiver le mod du Workshop : {0}</value>
+  </data>
+  <data name="AlreadyUnloaded" xml:space="preserve">
+    <value>CBP est déjà désactivé.</value>
+  </data>
+  <data name="ErrReadRegistry" xml:space="preserve">
+    <value>Impossible de lire le Registre Windows : {0}</value>
+  </data>
+  <data name="ErrKeepChoices" xml:space="preserve">
+    <value>Impossible de conserver les modifications facultatives : {0}</value>
+  </data>
+  <data name="SettingsReset" xml:space="preserve">
+    <value>Paramètres réinitialisés. Redémarrez le lanceur pour charger les valeurs par défaut.</value>
+  </data>
+  <data name="ErrArchivePrevious" xml:space="preserve">
+    <value>Impossible d’archiver la version précédente de CBP : {0}</value>
+  </data>
+  <data name="ErrMigration" xml:space="preserve">
+    <value>Échec de la migration : {0}</value>
+  </data>
+  <data name="ErrInstallCbp" xml:space="preserve">
+    <value>Échec de l’installation de CBP : {0}</value>
+  </data>
+  <data name="InstalledVersion" xml:space="preserve">
+    <value>Installation terminée : {0}</value>
+  </data>
+  <data name="ErrInstall" xml:space="preserve">
+    <value>Échec de l’installation : {0}</value>
+  </data>
+</root>

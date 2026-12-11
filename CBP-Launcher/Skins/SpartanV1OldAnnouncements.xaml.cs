@@ -110,7 +110,7 @@ namespace CBPLauncher.Skins
             else
             {
                 Paragraph errorParagraph = new Paragraph();
-                errorParagraph.Inlines.Add(new Run("Unable to load old announcements."));
+                errorParagraph.Inlines.Add(new Run(UiText.Get("OldAnnouncementsUnavailable")));
                 doc.Blocks.Add(errorParagraph);
             }
 
